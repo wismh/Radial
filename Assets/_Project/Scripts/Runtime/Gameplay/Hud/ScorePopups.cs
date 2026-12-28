@@ -16,6 +16,9 @@ namespace _Project.Hud
         private const float ObstacleSize = 2f;
         private const float BlockSize = 3f;
 
+        // In front of the matter, whatever flies there.
+        private const float Gap = 1f;
+
         private readonly PopupBatcher _stream;
 
         // A cube is only a few fragments: without this a wall of cubes would bury itself under "+5".
@@ -77,7 +80,7 @@ namespace _Project.Hud
             ScorePopupView popup = _pool.Spawn();
             Transform camera = _camera.Transform;
             popup.transform.SetParent(camera, false);
-            Vector3 local = camera.InverseTransformPoint(new Vector3(position.x, position.y, 0f));
+            Vector3 local = camera.InverseTransformPoint(_camera.InFrontOf(position, Gap));
             popup.Show(points, _palette.Random(), size, local);
             _shown.Add(popup);
         }

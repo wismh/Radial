@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using _Project.Content;
 using Unity.Collections;
-using Unity.Mathematics;
 
 namespace _Project.Fragments
 {
@@ -10,8 +9,8 @@ namespace _Project.Fragments
     public sealed class EdgeMeshLibrary : IDisposable
     {
         private readonly Dictionary<SlicedShape, int> _offsets = new();
-        private NativeList<float2> _vertices = new(4096, Allocator.Persistent);
-        private NativeList<int> _indices = new(8192, Allocator.Persistent);
+        private NativeList<PieceVertex> _vertices = new(16384, Allocator.Persistent);
+        private NativeList<int> _indices = new(32768, Allocator.Persistent);
         private NativeList<EdgeRange> _ranges = new(1024, Allocator.Persistent);
 
         public EdgeMeshLibrary(ShapeCatalog catalog)
@@ -27,7 +26,7 @@ namespace _Project.Fragments
             }
         }
 
-        public NativeArray<float2>.ReadOnly Vertices => _vertices.AsArray().AsReadOnly();
+        public NativeArray<PieceVertex>.ReadOnly Vertices => _vertices.AsArray().AsReadOnly();
 
         public NativeArray<int>.ReadOnly Indices => _indices.AsArray().AsReadOnly();
 
@@ -52,9 +51,14 @@ namespace _Project.Fragments
                 IndexCount = piece.Triangles.Length,
             });
 
-            foreach (UnityEngine.Vector2 vertex in piece.Vertices)
+            for (int i = 0; i < piece.Vertices.Length; i++)
             {
-                _vertices.Add(vertex);
+                _vertices.Add(new PieceVertex
+                {
+                    Position = piece.Vertices[i],
+                    Normal = piece.Normals[i],
+                    Bulge = piece.Bulges[i],
+                });
             }
 
             foreach (int index in piece.Triangles)

@@ -74,6 +74,7 @@ namespace _Project.Bootstrap
             Container.BindInterfacesAndSelfTo<FragmentSimulation>()
                 .AsSingle()
                 .WithArguments(config.FragmentCapacity, config.ObstacleCapacity);
+            Container.BindInterfacesAndSelfTo<FragmentTumbler>().AsSingle();
             Container.BindInterfacesAndSelfTo<EdgeMeshLibrary>().AsSingle();
             Container.BindInterfacesAndSelfTo<FragmentRenderer>().AsSingle().WithArguments(materials);
 

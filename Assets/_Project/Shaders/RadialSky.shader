@@ -14,14 +14,14 @@ Shader "Radial/Sky"
 
     SubShader
     {
-        Tags { "RenderPipeline" = "UniversalPipeline" "Queue" = "Transparent" "RenderType" = "Transparent" }
+        Tags { "RenderPipeline" = "UniversalPipeline" "Queue" = "Background" "RenderType" = "Background" }
         ZWrite Off
         ZTest Always
         Cull Off
 
         Pass
         {
-            Tags { "LightMode" = "Universal2D" }
+            Tags { "LightMode" = "UniversalForward" }
 
             HLSLPROGRAM
             #pragma vertex Vert

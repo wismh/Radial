@@ -9,6 +9,9 @@ namespace _Project.Feel
     /// <summary>Finds the row for an event and hands its parts to camera, haptics, sound, clock and particles.</summary>
     public sealed class FeelDirector
     {
+        // Particles start in front of the matter they come from.
+        private const float ParticleGap = 0.35f;
+
         private readonly FeelProfile _profile;
         private readonly CameraFeel _camera;
         private readonly HapticScheduler _haptics;
@@ -41,7 +44,7 @@ namespace _Project.Feel
             {
                 if (reaction.Event == feelEvent)
                 {
-                    Apply(reaction, new Vector3(position.x, position.y, 0f));
+                    Apply(reaction, new Vector3(position.x, position.y, -ParticleGap));
                 }
             }
         }

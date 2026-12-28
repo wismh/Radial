@@ -1,42 +1,42 @@
-// Flat vertex-coloured geometry: whole obstacles, dark walls, edge fragments and pieces of the balloon.
-Shader "Radial/Flat"
+// Solid vertex-coloured matter: whole obstacles, edge fragments, dark walls, the balloon, flying splinters.
+Shader "Radial/Matter"
 {
     Properties
     {
         _BaseColor ("Color", Color) = (1, 1, 1, 1)
+        _Contrast ("Light and shade", Range(0, 1)) = 1
     }
 
     SubShader
     {
-        Tags { "RenderPipeline" = "UniversalPipeline" "Queue" = "Transparent+20" "RenderType" = "Transparent" }
-        Blend SrcAlpha OneMinusSrcAlpha
-        ZWrite Off
-        ZTest Always
-        Cull Off
+        Tags { "RenderPipeline" = "UniversalPipeline" "Queue" = "Geometry" "RenderType" = "Opaque" }
 
         Pass
         {
-            Tags { "LightMode" = "Universal2D" }
+            Tags { "LightMode" = "UniversalForward" }
 
             HLSLPROGRAM
             #pragma vertex Vert
             #pragma fragment Frag
 
-            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
+            #include "RadialLight.hlsl"
 
             CBUFFER_START(UnityPerMaterial)
                 half4 _BaseColor;
+                half _Contrast;
             CBUFFER_END
 
             struct Attributes
             {
                 float3 position : POSITION;
+                float3 normal : NORMAL;
                 half4 color : COLOR;
             };
 
             struct Varyings
             {
                 float4 position : SV_POSITION;
+                float3 normal : TEXCOORD0;
                 half4 color : COLOR;
             };
 
@@ -44,13 +44,14 @@ Shader "Radial/Flat"
             {
                 Varyings output;
                 output.position = TransformObjectToHClip(input.position);
+                output.normal = TransformObjectToWorldNormal(input.normal);
                 output.color = input.color * _BaseColor;
                 return output;
             }
 
             half4 Frag(Varyings input) : SV_Target
             {
-                return input.color;
+                return half4(lerp(input.color.rgb, RadialLight(input.color.rgb, input.normal), _Contrast), 1);
             }
             ENDHLSL
         }

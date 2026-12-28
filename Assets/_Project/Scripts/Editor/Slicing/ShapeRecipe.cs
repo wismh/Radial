@@ -11,10 +11,14 @@ namespace _Project.Editor.Slicing
         private const int CircleSegments = 48;
         private const int CircleColliderCorners = 16;
 
+        // A real half sphere would hang over its own collider when seen from above.
+        private const float DomeShare = 0.4f;
+
         public string Id;
         public Vector2[] Outline;
         public Vector2[][] Parts;
         public float CircleRadius;
+        public Dome Dome = Dome.Flat;
 
         public static ShapeRecipe Box(string id, float width, float height, float corner = 0.05f)
         {
@@ -28,6 +32,7 @@ namespace _Project.Editor.Slicing
             Outline = Regular(CircleSegments, radius, 0f),
             Parts = new[] { Regular(CircleColliderCorners, radius, 0f) },
             CircleRadius = radius,
+            Dome = new Dome(Vector2.zero, radius, radius * DomeShare),
         };
 
         /// <summary>Regular polygon with a corner pointing up.</summary>

@@ -1,6 +1,7 @@
 using System.IO;
 using System.Linq;
 using _Project.Content;
+using _Project.Simulation;
 using UnityEditor;
 using UnityEngine;
 
@@ -20,7 +21,7 @@ namespace _Project.Editor.Slicing
             foreach (ShapeRecipe recipe in ShapeRecipeBook.All)
             {
                 ColliderPart[] parts = recipe.Parts.Select(points => new ColliderPart { Points = points }).ToArray();
-                Bake(recipe.Id, recipe.Outline, EarClipper.Triangulate(recipe.Outline), recipe.CircleRadius, parts);
+                Bake(recipe.Id, recipe.Outline, EarClipper.Triangulate(recipe.Outline), recipe.Dome, recipe.CircleRadius, parts);
             }
 
             RebuildCatalog();
@@ -32,7 +33,7 @@ namespace _Project.Editor.Slicing
             foreach (Mesh mesh in Selection.GetFiltered<Mesh>(SelectionMode.Assets))
             {
                 Vector2[] vertices = mesh.vertices.Select(vertex => (Vector2)vertex).ToArray();
-                Bake(mesh.name.ToLowerInvariant(), vertices, mesh.triangles, 0f, null);
+                Bake(mesh.name.ToLowerInvariant(), vertices, mesh.triangles, Dome.Flat, 0f, null);
             }
 
             RebuildCatalog();
@@ -42,9 +43,9 @@ namespace _Project.Editor.Slicing
         private static bool CanSliceSelected() => Selection.GetFiltered<Mesh>(SelectionMode.Assets).Length > 0;
 
         private static void Bake(
-            string id, Vector2[] vertices, int[] triangles, float circleRadius, ColliderPart[] parts)
+            string id, Vector2[] vertices, int[] triangles, Dome dome, float circleRadius, ColliderPart[] parts)
         {
-            SliceResult slice = MeshSlicer.Slice(vertices, triangles);
+            SliceResult slice = MeshSlicer.Slice(vertices, triangles, dome);
             string path = $"{Folder}/{id}.asset";
             var shape = AssetDatabase.LoadAssetAtPath<SlicedShape>(path);
 
@@ -62,21 +63,12 @@ namespace _Project.Editor.Slicing
                 AssetDatabase.AddObjectToAsset(whole, shape);
             }
 
-            FillWhole(whole, id, vertices, triangles);
+            whole.name = id;
+            slice.Whole.Fill(whole, MatterVolume.Depth);
             shape.Fill(
                 id, whole, slice.Grid, slice.CellSize, slice.Origin, slice.Area, circleRadius,
                 parts ?? PartsFromCells(slice), slice.Fragments, slice.Edges);
             EditorUtility.SetDirty(shape);
-        }
-
-        private static void FillWhole(Mesh mesh, string id, Vector2[] vertices, int[] triangles)
-        {
-            mesh.Clear();
-            mesh.name = id;
-            mesh.vertices = vertices.Select(vertex => (Vector3)vertex).ToArray();
-            mesh.colors32 = Enumerable.Repeat(new Color32(255, 255, 255, 255), vertices.Length).ToArray();
-            mesh.triangles = triangles;
-            mesh.RecalculateBounds();
         }
 
         private static ColliderPart[] PartsFromCells(SliceResult slice)

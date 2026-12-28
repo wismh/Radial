@@ -3,7 +3,7 @@ using _Project.Feel;
 using _Project.Fragments;
 using _Project.Hole;
 using _Project.Hud;
-using _Project.Levels;
+using _Project.Simulation;
 using _Project.World;
 using Unity.Mathematics;
 using UnityEngine;
@@ -22,6 +22,7 @@ namespace _Project.Run
         private readonly HoleController _hole;
         private readonly HoleView _holeView;
         private readonly BalloonView _balloon;
+        private readonly FragmentTumbler _tumbler;
         private readonly FragmentRenderer _fragments;
         private readonly ScorePopups _popups;
         private readonly IntakeMeter _intake;
@@ -37,6 +38,7 @@ namespace _Project.Run
             HoleController hole,
             HoleView holeView,
             BalloonView balloon,
+            FragmentTumbler tumbler,
             FragmentRenderer fragments,
             ScorePopups popups,
             IntakeMeter intake,
@@ -51,6 +53,7 @@ namespace _Project.Run
             _hole = hole;
             _holeView = holeView;
             _balloon = balloon;
+            _tumbler = tumbler;
             _fragments = fragments;
             _popups = popups;
             _intake = intake;
@@ -77,11 +80,12 @@ namespace _Project.Run
             _camera.Render(_cameraFeel.Offset, _cameraFeel.Degrees, _cameraFeel.Zoom);
 
             float lens = Mathf.Lerp(CalmLens, FeedingLens, intake) * _hole.Size;
-            float halfWidth = Mathf.Max(PlayField.HalfWidth, _camera.HalfHeight * Screen.width / Screen.height);
-            _sky.Render(_camera.View, halfWidth, _hole.Position, lens, dt);
-            _holeView.Render(_hole, intake, _referee.ExitAlarm, dt);
+            float2 lean = _camera.LookSlope(_hole.Position) * FunnelShape.Lean;
+            _sky.Render(_camera, _hole.Position, lens, dt);
+            _holeView.Render(_hole, intake, _referee.ExitAlarm, lean, dt);
             _balloon.Render(_referee.Fear, dt);
-            _fragments.Render(_hole.Position, _camera.View.Center);
+            _tumbler.Step(_hole.Position, _hole.DiscRadius, dt);
+            _fragments.Render(_hole.Position, lean, _camera.View.Center);
             _popups.Tick(dt, _hole.Position);
         }
     }

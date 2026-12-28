@@ -10,6 +10,9 @@ namespace _Project.Editor.Slicing
         public Vector2 CellSize;
         public Vector2 Origin;
         public float Area;
+
+        /// <summary>The untouched model.</summary>
+        public VolumeBuilder Whole;
         public FragmentSeed[] Fragments;
         public EdgePiece[] Edges;
     }

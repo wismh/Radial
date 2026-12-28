@@ -16,8 +16,9 @@ namespace _Project.Obstacles
         {
             var center = new Vector2(wall.Center.X, wall.Center.Y + blockBottom);
             var size = new Vector2(wall.Size.X, wall.Size.Y);
-            transform.SetPositionAndRotation(center, Quaternion.Euler(0f, 0f, wall.Rotation));
-            transform.localScale = new Vector3(size.x, size.y, 1f);
+            transform.SetPositionAndRotation(
+                new Vector3(center.x, center.y, MatterVolume.Depth * 0.5f), Quaternion.Euler(0f, 0f, wall.Rotation));
+            transform.localScale = new Vector3(size.x, size.y, MatterVolume.Depth);
             return new WallSegment(center, size, wall.Rotation * Mathf.Deg2Rad);
         }
 
