@@ -1,0 +1,26 @@
+{
+  "id": "cage",
+  "difficulty": "hard",
+  "height": 11.6,
+  "obstacles": [
+    {"shape": "beam", "pos": [-2, 0.6]},
+    {"shape": "beam", "pos": [2, 0.6]},
+    {"shape": "beam", "pos": [-2, 8.66]},
+    {"shape": "beam", "pos": [2, 8.66]},
+    {"shape": "beam", "pos": [-3.6, 2.8], "rot": 90},
+    {"shape": "beam", "pos": [-3.6, 6.5], "rot": 90},
+    {"shape": "beam", "pos": [3.6, 2.8], "rot": 90},
+    {"shape": "beam", "pos": [3.6, 6.5], "rot": 90},
+    {"shape": "triangle", "pos": [-1.8, 2.4], "body": "dynamic", "gravity": 0, "activate": {"when": "onTouched"}},
+    {"shape": "triangle", "pos": [1.8, 2.4], "rot": 60, "body": "dynamic", "gravity": 0, "activate": {"when": "onTouched"}},
+    {"shape": "triangle", "pos": [0, 4.5], "rot": 180, "body": "dynamic", "gravity": 0, "activate": {"when": "onTouched"}},
+    {"shape": "triangle", "pos": [-1.8, 6.6], "rot": 30, "body": "dynamic", "gravity": 0, "activate": {"when": "onTouched"}},
+    {"shape": "triangle", "pos": [1.8, 6.6], "body": "dynamic", "gravity": 0, "activate": {"when": "onTouched"}},
+    {"shape": "ball_s", "pos": [0, 2.2], "body": "dynamic", "gravity": 0.15, "activate": {"when": "distanceToBalloon", "value": 8}},
+    {"shape": "ball_s", "pos": [-2.2, 4.5], "body": "dynamic", "gravity": 0.15, "activate": {"when": "distanceToBalloon", "value": 8}},
+    {"shape": "ball_s", "pos": [2.2, 4.5], "body": "dynamic", "gravity": 0.15, "activate": {"when": "distanceToBalloon", "value": 8}},
+    {"shape": "ball_s", "pos": [0, 6.8], "body": "dynamic", "gravity": 0.15, "activate": {"when": "distanceToBalloon", "value": 8}},
+    {"shape": "cross", "pos": [-2, 10.3], "motion": {"type": "rotate", "amplitude": 1, "period": 3}},
+    {"shape": "cross", "pos": [2, 10.3], "motion": {"type": "rotate", "amplitude": -1, "period": 3}}
+  ]
+}

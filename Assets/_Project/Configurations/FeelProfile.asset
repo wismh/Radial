@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd69b1bc7c856b948aa4ec80edd8a767, type: 3}
+  m_Name: FeelProfile
+  m_EditorClassIdentifier: Radial.Gameplay::_Project.Feel.FeelProfile
+  reactions:
+  - Event: 0
+    Trauma: 0
+    Zoom: 0
+    Haptic: 2
+    Sound: {fileID: 11400000, guid: 326c8941c201286469da87e86fe58b10, type: 2}
+    IsMelodic: 0
+    HitStopSeconds: 0
+    Fx: 1
+  - Event: 1
+    Trauma: 0.22
+    Zoom: 0
+    Haptic: 3
+    Sound: {fileID: 11400000, guid: 9e896562d8e948c46aa6187e8c847049, type: 2}
+    IsMelodic: 1
+    HitStopSeconds: 0
+    Fx: 2
+  - Event: 2
+    Trauma: 0.25
+    Zoom: 0.02
+    Haptic: 4
+    Sound: {fileID: 11400000, guid: 91c0dcd56954ffe49ae2296db4fe7528, type: 2}
+    IsMelodic: 0
+    HitStopSeconds: 0
+    Fx: 0
+  - Event: 3
+    Trauma: 0.25
+    Zoom: 0
+    Haptic: 2
+    Sound: {fileID: 11400000, guid: 1e74fab1f85932542b863a2752ad30fb, type: 2}
+    IsMelodic: 0
+    HitStopSeconds: 0
+    Fx: 3
+  - Event: 4
+    Trauma: 0
+    Zoom: 0
+    Haptic: 3
+    Sound: {fileID: 11400000, guid: 07d4893afd248084a9197abee16ad7a1, type: 2}
+    IsMelodic: 0
+    HitStopSeconds: 0
+    Fx: 0
+  - Event: 5
+    Trauma: 0
+    Zoom: 0
+    Haptic: 2
+    Sound: {fileID: 11400000, guid: e7370892848cc6946ac30d86faa0ab68, type: 2}
+    IsMelodic: 0
+    HitStopSeconds: 0
+    Fx: 0
+  - Event: 6
+    Trauma: 0.9
+    Zoom: 0.04
+    Haptic: 6
+    Sound: {fileID: 11400000, guid: 8b6023def4b04ac4f885803ebda83c86, type: 2}
+    IsMelodic: 0
+    HitStopSeconds: 0.08
+    Fx: 4
+  - Event: 7
+    Trauma: 0.6
+    Zoom: 0
+    Haptic: 6
+    Sound: {fileID: 11400000, guid: 60cfe351937b76d4a8ad43733d92309b, type: 2}
+    IsMelodic: 0
+    HitStopSeconds: 0
+    Fx: 5
+  - Event: 8
+    Trauma: 0.3
+    Zoom: -0.06
+    Haptic: 4
+    Sound: {fileID: 11400000, guid: 36ee2396933fe4341afc0e7740ea6d80, type: 2}
+    IsMelodic: 0
+    HitStopSeconds: 0
+    Fx: 6
+  maxShakeOffset: 0.18
+  maxShakeDegrees: 1.2
+  intakeShake: 0.02
+  crunches:
+  - {fileID: 8300000, guid: e05381175bd48fc4bb10303aa9577e19, type: 3}
+  - {fileID: 8300000, guid: e21228064b60e0d4f88c42c8607de84d, type: 3}
+  - {fileID: 8300000, guid: 52e51833af4d5ad4f9a56516cba55a78, type: 3}
+  - {fileID: 8300000, guid: 9add5b269bc50164fac6aaaf5a614812, type: 3}
+  - {fileID: 8300000, guid: 28c63268ac9b1104dbc9fb8c426f968f, type: 3}
+  - {fileID: 8300000, guid: d22f3e8607ebe99408f8b17e0e304c81, type: 3}
+  - {fileID: 8300000, guid: 2bf2412917c26f84caa8f02cf0ea657b, type: 3}
+  crunchVolume: 0.35
+  hum: {fileID: 11400000, guid: f60f71e28eababd419ca9e8edba63f39, type: 2}
+  music: {fileID: 11400000, guid: dcaa265f7790d174f8a3be36af96a4b3, type: 2}

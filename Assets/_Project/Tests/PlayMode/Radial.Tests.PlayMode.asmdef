@@ -7,6 +7,8 @@
         "Radial.Gameplay",
         "Zenject",
         "MyToolkit.Runtime",
+        "UniTask",
+        "Unity.InputSystem",
         "Unity.Mathematics",
         "Unity.Collections",
         "UnityEngine.TestRunner",

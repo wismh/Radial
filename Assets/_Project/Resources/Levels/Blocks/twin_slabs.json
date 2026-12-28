@@ -1,0 +1,14 @@
+{
+  "id": "twin_slabs",
+  "difficulty": "medium",
+  "height": 11.2,
+  "obstacles": [
+    {"shape": "slab", "pos": [-2.62, 2.3], "motion": {"type": "slideY", "amplitude": 0.35, "period": 3}},
+    {"shape": "slab", "pos": [2.62, 2.3], "motion": {"type": "slideY", "amplitude": -0.35, "period": 3}},
+    {"shape": "cross", "pos": [0, 5.9], "rot": 30, "body": "dynamic", "gravity": 0.3, "activate": {"when": "distanceToBalloon", "value": 8.5}},
+    {"shape": "tile", "pos": [-3.6, 6.6], "motion": {"type": "rotate", "amplitude": 1, "period": 5}},
+    {"shape": "tile", "pos": [3.6, 6.6], "motion": {"type": "rotate", "amplitude": -1, "period": 5}},
+    {"shape": "beam", "pos": [-2.2, 9.4], "motion": {"type": "pendulum", "amplitude": 18, "period": 2.6}},
+    {"shape": "beam", "pos": [2.2, 9.4], "motion": {"type": "pendulum", "amplitude": -18, "period": 2.6}}
+  ]
+}

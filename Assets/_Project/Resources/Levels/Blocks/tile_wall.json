@@ -1,0 +1,12 @@
+{
+  "id": "tile_wall",
+  "difficulty": "easy",
+  "height": 9.6,
+  "walls": [
+    {"pos": [-4.6, 4.8], "size": [0.33, 9.6], "rot": 0},
+    {"pos": [4.6, 4.8], "size": [0.33, 9.6], "rot": 0}
+  ],
+  "obstacles": [
+    {"shape": "tile", "pos": [-3.45, 1.35], "repeat": {"columns": 6, "rows": 6, "step": [1.38, 1.38]}}
+  ]
+}

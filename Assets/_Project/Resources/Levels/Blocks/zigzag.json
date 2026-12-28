@@ -1,0 +1,22 @@
+{
+  "id": "zigzag",
+  "difficulty": "hard",
+  "height": 12.2,
+  "walls": [
+    {"pos": [-2.5, 1.95], "size": [5.84, 0.36], "rot": 6.9},
+    {"pos": [2.5, 7.75], "size": [5.84, 0.36], "rot": 173.1}
+  ],
+  "obstacles": [
+    {"shape": "ball_m", "pos": [-3.6, 3.05], "body": "dynamic", "gravity": 0.8, "activate": {"when": "distanceToBalloon", "value": 9}},
+    {"shape": "ball_m", "pos": [-1.6, 3.25], "body": "dynamic", "gravity": 0.8, "activate": {"when": "distanceToBalloon", "value": 9}},
+    {"shape": "tile", "pos": [3.4, 2.6], "motion": {"type": "rotate", "amplitude": 1, "period": 4}},
+    {"shape": "ball_m", "pos": [3.6, 8.85], "body": "dynamic", "gravity": 0.8, "activate": {"when": "distanceToBalloon", "value": 9}},
+    {"shape": "ball_m", "pos": [1.6, 9.05], "body": "dynamic", "gravity": 0.8, "activate": {"when": "distanceToBalloon", "value": 9}},
+    {"shape": "tile", "pos": [-3.4, 8.4], "motion": {"type": "rotate", "amplitude": -1, "period": 4}},
+    {"shape": "beam", "pos": [-2.6, 5.6], "motion": {"type": "pendulum", "amplitude": 25, "period": 3}},
+    {"shape": "beam", "pos": [2.6, 5.6], "motion": {"type": "pendulum", "amplitude": -25, "period": 3}},
+    {"shape": "brick", "pos": [-2, 11.2]},
+    {"shape": "brick", "pos": [0.7, 11.2]},
+    {"shape": "brick", "pos": [3.4, 11.2]}
+  ]
+}

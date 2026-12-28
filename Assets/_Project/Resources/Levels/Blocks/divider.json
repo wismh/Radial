@@ -1,0 +1,24 @@
+{
+  "id": "divider",
+  "difficulty": "hard",
+  "height": 12.2,
+  "walls": [
+    {"pos": [0, 6.1], "size": [0.36, 8.4], "rot": 0}
+  ],
+  "obstacles": [
+    {"shape": "beam", "pos": [-2.6, 2.2], "motion": {"type": "rotate", "amplitude": 1, "period": 3.4}},
+    {"shape": "beam", "pos": [2.6, 2.2], "motion": {"type": "rotate", "amplitude": -1, "period": 3.4}},
+    {"shape": "ball_s", "pos": [-1, 4.15], "motion": {"type": "slideX", "amplitude": -0.35, "period": 2}},
+    {"shape": "ball_s", "pos": [1, 4.15], "motion": {"type": "slideX", "amplitude": 0.35, "period": 2}},
+    {"shape": "ball_s", "pos": [-4.2, 4.15]},
+    {"shape": "ball_s", "pos": [4.2, 4.15]},
+    {"shape": "beam", "pos": [-2.6, 6.1], "rot": 30, "motion": {"type": "rotate", "amplitude": 1, "period": 3.4}},
+    {"shape": "beam", "pos": [2.6, 6.1], "rot": -30, "motion": {"type": "rotate", "amplitude": -1, "period": 3.4}},
+    {"shape": "ball_s", "pos": [-1, 8.05], "motion": {"type": "slideX", "amplitude": -0.35, "period": 2}},
+    {"shape": "ball_s", "pos": [1, 8.05], "motion": {"type": "slideX", "amplitude": 0.35, "period": 2}},
+    {"shape": "ball_s", "pos": [-4.2, 8.05]},
+    {"shape": "ball_s", "pos": [4.2, 8.05]},
+    {"shape": "beam", "pos": [-2.6, 10], "rot": 60, "motion": {"type": "rotate", "amplitude": 1, "period": 3.4}},
+    {"shape": "beam", "pos": [2.6, 10], "rot": -60, "motion": {"type": "rotate", "amplitude": -1, "period": 3.4}}
+  ]
+}

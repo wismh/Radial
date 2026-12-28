@@ -1,0 +1,7 @@
+{
+  "levels": [
+    ["tile_wall", "ball_chain", "brick_wall", "ball_rain", "tile_wall"],
+    ["ball_chain", "ball_in_cubes", "brick_wall", "honeycomb", "ball_rain", "brackets_balls"],
+    ["tile_wall", "funnel_crosses", "ball_chain", "twin_slabs", "honeycomb", "cage", "ray_fan"]
+  ]
+}

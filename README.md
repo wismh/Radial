@@ -1,8 +1,70 @@
 # Radial
 
-Test task project. Unity **6000.3.29f1**, 2D URP, New Input System.
+A hot-air balloon climbs through white obstacles. Drag the black hole to shred and swallow them before a fragment
+touches the balloon.
 
-Open this folder in Unity Hub (Editor `6000.3.29f1`). First import will restore UPM packages (Addressables, Steamworks.NET, SoftMask, UIEffect, HierarchyDecorator).
+Unity 6000.3.29f1, URP 2D. Open `Assets/_Project/Scenes/MainScene.unity` (or `BootstrapScene`) and press Play in a
+portrait Game view. The mouse works as the finger.
+
+## How to play
+
+- Drag anywhere: the hole repeats the way of the finger.
+- White fragments are deadly for the balloon until they cross the rim of the hole. After that they are safe.
+- Dark walls stop the hole and the fragments, not the balloon. A wall that drags the hole below the screen ends the run.
+- +1 for a fragment, +5 for a whole obstacle, +50 for a block without a single lost fragment.
+
+## How it is built
+
+| Assembly | What it does | Sees |
+|----------|--------------|------|
+| `Radial.Domain` | levels, generator, validator, run, score, feel timing. No engine references | nothing |
+| `Radial.Simulation` | walls, hole, fragments: Burst jobs over native arrays | Domain |
+| `Radial.Gameplay` | views, physics bodies, input, sound, haptics, UI, JSON, `RadialInstaller` | both |
+| `Radial.Editor` | slicer, content tools | all |
+
+`RunLoop` holds the order of a frame, `RunReferee` the rules, `FeelProfile` (an asset) what each event looks, sounds and
+feels like.
+
+**Fracture.** `Tools > Radial > Rebuild Shapes` cuts every shape into cells in the Editor. Full cells share one quad and
+are drawn with instancing; cells cut by the outline keep their own mesh and go into one dynamic mesh. An obstacle shows
+its whole model until the first bite.
+
+**Fragments.** Each has its own velocity. The hole only adds a pull towards its current centre, so on a turn a fragment
+bends its way instead of following the finger.
+
+## Levels
+
+Obstacle → block → level. Everything is JSON in `Assets/_Project/Resources/Levels`:
+
+- `Blocks/*.json` — one library for both kinds of levels. A new file is a new block, no code and nothing to register.
+- `campaign.json` — static levels, played first and in this order.
+- `Templates/*.json` — difficulty patterns such as easy → medium → easy. After the campaign a level is generated from two
+  of them; the level number is the seed, so a retry always gets the same combination.
+
+A block (`x` is −5…5, `y` counts from the bottom of the block):
+
+```json
+{
+  "id": "example", "difficulty": "easy", "height": 8,
+  "walls": [{ "pos": [-4.6, 4], "size": [0.33, 8], "rot": 0 }],
+  "obstacles": [
+    { "shape": "tile", "pos": [-3.4, 1.4], "repeat": { "columns": 6, "rows": 3, "step": [1.38, 1.38], "shift": 0 } },
+    { "shape": "ball_l", "pos": [0, 6.4], "body": "dynamic", "gravity": 0.5,
+      "activate": { "when": "distanceToBalloon", "value": 9 } },
+    { "shape": "beam", "pos": [0, 5.2], "motion": { "type": "slideX", "amplitude": 1, "period": 3 } }
+  ]
+}
+```
+
+- Shapes: `tile cube slab brick beam beam_short ray ball_s ball_m ball_l hex triangle cross bracket`
+- Motion: `slideX slideY rotate pendulum`. Activation: `onEnterScreen distanceToBalloon onTouched delay`.
+- `Tools > Radial > Validate Content` reports typos, overlaps, passages too narrow for the hole and blocks that are too
+  heavy. `Tools > Radial > Block Preview` draws a block.
+
+## Tests
+
+Window > General > Test Runner. `Radial.Tests.EditMode` covers rules, generator, simulation, slicer and all level files;
+`Radial.Tests.PlayMode` plays the real scene through a virtual mouse.
 
 ## Layout
 
@@ -34,4 +96,4 @@ All namespaces are `MyToolkit.<Module>` (Editor code: `MyToolkit.<Module>.Editor
 
 Editor: source generators (scenes in build, addressable constants, prefab names), custom code-gen, Toolbar Shortcuts.
 
-Assemblies: `MyToolkit.Runtime` (`Scripts/` except `Editor/`), `MyToolkit.Editor`, `MyToolkit.Tests.EditMode` (`Tests/EditMode`). The toolkit must not reference game code: the game implements `ISceneCatalog` (see `_Project/Scripts/Runtime/Bootstrap/SceneCatalog.cs`) and binds it before `SceneLoaderServiceInstaller.Install`. Run the tests from Window > General > Test Runner (EditMode).
+Assemblies: `MyToolkit.Runtime` (`Scripts/` except `Editor/`), `MyToolkit.Editor`, `MyToolkit.Tests.EditMode` (`Tests/EditMode`). The toolkit must not reference game code: the game implements `ISceneCatalog` (see `_Project/Scripts/Runtime/Gameplay/Bootstrap/SceneCatalog.cs`) and binds it before `SceneLoaderServiceInstaller.Install`. Run the tests from Window > General > Test Runner (EditMode).

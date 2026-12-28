@@ -84,7 +84,6 @@ namespace _Project.Simulation
             {
                 owner.Alive--;
                 owner.Absorbed++;
-                owner.LastAbsorbedAt = fragment.Position;
                 result.Absorbed++;
             }
             else if (fragment.State == FragmentState.Lost)

@@ -9,6 +9,12 @@ namespace _Project.Simulation
     /// </summary>
     public sealed class HoleMotor
     {
+        // The player cannot steer into the bottom edge: only a wall may drag the hole out of the screen.
+        private const float BottomMargin = 0.6f;
+
+        // Leaves a strip where the player sees what comes before the disc reaches it.
+        private const float TopMargin = 2.5f;
+
         private readonly HoleSettings _settings;
         private float2 _target;
 
@@ -68,7 +74,9 @@ namespace _Project.Simulation
                 target = Position + lead * (_settings.Leash / distance);
             }
 
-            return math.clamp(target, view.Center - view.HalfSize, view.Center + view.HalfSize);
+            float2 lowest = view.Center - view.HalfSize + new float2(0f, BottomMargin);
+            float2 highest = view.Center + view.HalfSize - new float2(0f, TopMargin);
+            return math.clamp(target, lowest, highest);
         }
     }
 }

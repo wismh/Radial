@@ -90,7 +90,7 @@ namespace _Project.Simulation
         {
             bool inside = math.distancesq(fragment.Position, hole.Center) < hole.FieldRadius * hole.FieldRadius;
 
-            if (!inside || hole.Strength <= 0f)
+            if (!inside || fragment.Position.y > hole.Ceiling || hole.Strength <= 0f)
             {
                 return;
             }

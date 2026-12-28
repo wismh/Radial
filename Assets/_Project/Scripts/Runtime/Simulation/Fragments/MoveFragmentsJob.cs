@@ -19,8 +19,9 @@ namespace _Project.Simulation
         public void Execute(int index)
         {
             Fragment fragment = Fragments[index];
+            bool isFree = fragment.State == FragmentState.None;
 
-            if (fragment.State == FragmentState.None)
+            if (isFree)
             {
                 return;
             }

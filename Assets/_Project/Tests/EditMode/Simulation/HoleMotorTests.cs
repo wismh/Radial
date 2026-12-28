@@ -49,7 +49,7 @@ namespace _Project.Tests
             _motor.Steer(new float2(100f, 100f));
             Run(1f);
             Assert.That(_motor.Position.x, Is.EqualTo(5f).Within(0.01f));
-            Assert.That(_motor.Position.y - _cameraY, Is.EqualTo(7.5f).Within(0.05f));
+            Assert.That(_motor.Position.y - _cameraY, Is.EqualTo(5f).Within(0.05f));
         }
 
         [Test]

@@ -1,0 +1,8 @@
+{
+  "id": "brick_wall",
+  "difficulty": "easy",
+  "height": 8.2,
+  "obstacles": [
+    {"shape": "brick", "pos": [-3.3, 0.95], "repeat": {"columns": 3, "rows": 8, "step": [2.65, 0.82], "shift": 1.3}}
+  ]
+}

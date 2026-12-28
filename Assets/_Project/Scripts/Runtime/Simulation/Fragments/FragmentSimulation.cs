@@ -38,6 +38,8 @@ namespace _Project.Simulation
         /// <summary>The whole buffer, free places included.</summary>
         public NativeArray<Fragment>.ReadOnly Fragments => _fragments.AsReadOnly();
 
+        public NativeArray<OwnerTally>.ReadOnly Owners => _owners.AsReadOnly();
+
         /// <summary>Every used fragment has an index below this one.</summary>
         public int UsedLength { get; private set; }
 

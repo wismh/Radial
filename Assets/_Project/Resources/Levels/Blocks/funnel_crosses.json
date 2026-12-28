@@ -1,0 +1,20 @@
+{
+  "id": "funnel_crosses",
+  "difficulty": "medium",
+  "height": 12.6,
+  "walls": [
+    {"pos": [-3.62, 3.8], "size": [6.3, 0.36], "rot": 124.3},
+    {"pos": [3.62, 3.8], "size": [6.3, 0.36], "rot": 55.7}
+  ],
+  "obstacles": [
+    {"shape": "cross", "pos": [0, 3.6], "rot": 20, "body": "dynamic", "gravity": 0.25, "activate": {"when": "distanceToBalloon", "value": 9}},
+    {"shape": "beam_short", "pos": [-1.6, 5.3], "rot": 35, "body": "dynamic", "gravity": 0.25, "activate": {"when": "distanceToBalloon", "value": 10}},
+    {"shape": "beam_short", "pos": [1.7, 5.4], "rot": -30, "body": "dynamic", "gravity": 0.25, "activate": {"when": "distanceToBalloon", "value": 10}},
+    {"shape": "cross", "pos": [-2.9, 7.6], "rot": 10, "body": "dynamic", "gravity": 0.3, "activate": {"when": "distanceToBalloon", "value": 10}},
+    {"shape": "cross", "pos": [0, 7.2], "rot": 45, "body": "dynamic", "gravity": 0.3, "activate": {"when": "distanceToBalloon", "value": 10}},
+    {"shape": "cross", "pos": [2.9, 7.6], "rot": -15, "body": "dynamic", "gravity": 0.3, "activate": {"when": "distanceToBalloon", "value": 10}},
+    {"shape": "beam", "pos": [-1.9, 9.4], "rot": 12, "body": "dynamic", "gravity": 0.3, "activate": {"when": "distanceToBalloon", "value": 11}},
+    {"shape": "beam", "pos": [2, 9.6], "rot": -10, "body": "dynamic", "gravity": 0.3, "activate": {"when": "distanceToBalloon", "value": 11}},
+    {"shape": "cross", "pos": [0, 11.4], "body": "dynamic", "gravity": 0.35, "activate": {"when": "distanceToBalloon", "value": 11}}
+  ]
+}

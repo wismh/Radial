@@ -1,5 +1,3 @@
-using Unity.Mathematics;
-
 namespace _Project.Simulation
 {
     /// <summary>What is left of an obstacle.</summary>
@@ -11,7 +9,6 @@ namespace _Project.Simulation
         /// <summary>Attached and flying together.</summary>
         public int Alive;
         public int Absorbed;
-        public float2 LastAbsorbedAt;
 
         /// <summary>Some of the attached fragments were torn off in the last step.</summary>
         public bool Bitten;

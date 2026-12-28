@@ -1,0 +1,27 @@
+{
+  "id": "ray_fan",
+  "difficulty": "hard",
+  "height": 12.8,
+  "obstacles": [
+    {"shape": "ray", "pos": [3.25, 0.7]},
+    {"shape": "ray", "pos": [3.0, 1.94], "rot": 22.5},
+    {"shape": "ray", "pos": [2.3, 3.0], "rot": 45.0},
+    {"shape": "ray", "pos": [1.24, 3.7], "rot": 67.5},
+    {"shape": "ray", "pos": [0.0, 3.95], "rot": 90.0},
+    {"shape": "ray", "pos": [-1.24, 3.7], "rot": 112.5},
+    {"shape": "ray", "pos": [-2.3, 3.0], "rot": 135.0},
+    {"shape": "ray", "pos": [-3.0, 1.94], "rot": 157.5},
+    {"shape": "ray", "pos": [-3.25, 0.7], "rot": 180.0},
+    {"shape": "ray", "pos": [3.25, 12.1]},
+    {"shape": "ray", "pos": [3.0, 10.86], "rot": -22.5},
+    {"shape": "ray", "pos": [2.3, 9.8], "rot": -45.0},
+    {"shape": "ray", "pos": [1.24, 9.1], "rot": -67.5},
+    {"shape": "ray", "pos": [0.0, 8.85], "rot": -90.0},
+    {"shape": "ray", "pos": [-1.24, 9.1], "rot": -112.5},
+    {"shape": "ray", "pos": [-2.3, 9.8], "rot": -135.0},
+    {"shape": "ray", "pos": [-3.0, 10.86], "rot": -157.5},
+    {"shape": "ray", "pos": [-3.25, 12.1], "rot": -180.0},
+    {"shape": "ball_m", "pos": [0, 1.1], "motion": {"type": "slideX", "amplitude": 0.3, "period": 1.6}},
+    {"shape": "ball_m", "pos": [0, 11.7], "motion": {"type": "slideX", "amplitude": 0.3, "period": 1.6}}
+  ]
+}

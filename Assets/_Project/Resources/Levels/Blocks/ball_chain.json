@@ -1,0 +1,25 @@
+{
+  "id": "ball_chain",
+  "difficulty": "easy",
+  "height": 10.2,
+  "obstacles": [
+    {"shape": "ball_m", "pos": [-3.7, 1.02], "motion": {"type": "slideX", "amplitude": 0.7, "period": 3.2}},
+    {"shape": "ball_m", "pos": [-1.85, 1.57], "motion": {"type": "slideX", "amplitude": 0.7, "period": 3.2}},
+    {"shape": "ball_m", "pos": [0.0, 1.75], "motion": {"type": "slideX", "amplitude": 0.7, "period": 3.2}},
+    {"shape": "ball_m", "pos": [1.85, 1.57], "motion": {"type": "slideX", "amplitude": 0.7, "period": 3.2}},
+    {"shape": "ball_m", "pos": [3.7, 1.02], "motion": {"type": "slideX", "amplitude": 0.7, "period": 3.2}},
+    {"shape": "ball_m", "pos": [-2.78, 3.74], "motion": {"type": "slideX", "amplitude": -0.8, "period": 3.2}},
+    {"shape": "ball_m", "pos": [-0.93, 4.1], "motion": {"type": "slideX", "amplitude": -0.8, "period": 3.2}},
+    {"shape": "ball_m", "pos": [0.93, 4.1], "motion": {"type": "slideX", "amplitude": -0.8, "period": 3.2}},
+    {"shape": "ball_m", "pos": [2.78, 3.74], "motion": {"type": "slideX", "amplitude": -0.8, "period": 3.2}},
+    {"shape": "ball_m", "pos": [-3.7, 5.82], "motion": {"type": "slideX", "amplitude": 0.7, "period": 3.2}},
+    {"shape": "ball_m", "pos": [-1.85, 6.37], "motion": {"type": "slideX", "amplitude": 0.7, "period": 3.2}},
+    {"shape": "ball_m", "pos": [0.0, 6.55], "motion": {"type": "slideX", "amplitude": 0.7, "period": 3.2}},
+    {"shape": "ball_m", "pos": [1.85, 6.37], "motion": {"type": "slideX", "amplitude": 0.7, "period": 3.2}},
+    {"shape": "ball_m", "pos": [3.7, 5.82], "motion": {"type": "slideX", "amplitude": 0.7, "period": 3.2}},
+    {"shape": "ball_m", "pos": [-2.78, 8.54], "motion": {"type": "slideX", "amplitude": -0.8, "period": 3.2}},
+    {"shape": "ball_m", "pos": [-0.93, 8.9], "motion": {"type": "slideX", "amplitude": -0.8, "period": 3.2}},
+    {"shape": "ball_m", "pos": [0.93, 8.9], "motion": {"type": "slideX", "amplitude": -0.8, "period": 3.2}},
+    {"shape": "ball_m", "pos": [2.78, 8.54], "motion": {"type": "slideX", "amplitude": -0.8, "period": 3.2}}
+  ]
+}

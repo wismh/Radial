@@ -30,8 +30,12 @@ namespace _Project.Save
                     (Action<GameSaveState, int>)SetVersion,
                     savePath,
                     (Func<GameSaveState>)CreateDefault)
+                .OnInstantiated<SaveService<GameSaveState>>(Load)
                 .NonLazy();
         }
+
+        /// <summary>The file is tiny, so it is read at once: nobody can ever see the service without a state.</summary>
+        private static void Load(InjectContext context, SaveService<GameSaveState> service) => service.Load();
 
         private static void SetVersion(GameSaveState state, int version)
         {

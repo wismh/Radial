@@ -1,0 +1,10 @@
+{
+  "id": "ball_in_cubes",
+  "difficulty": "medium",
+  "height": 11.4,
+  "obstacles": [
+    {"shape": "cube", "pos": [-3.36, 0.6], "body": "dynamic", "gravity": 0, "repeat": {"columns": 13, "rows": 9, "step": [0.56, 0.56]}},
+    {"shape": "ball_l", "pos": [0.6, 7.6], "body": "dynamic", "gravity": 1.0, "activate": {"when": "distanceToBalloon", "value": 12.5}},
+    {"shape": "ball_m", "pos": [-2.9, 9.6], "body": "dynamic", "gravity": 0.8, "activate": {"when": "distanceToBalloon", "value": 12}}
+  ]
+}

@@ -1,0 +1,1361 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &-8202340493094244391
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: slab
+  serializedVersion: 12
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 54
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 20
+    localAABB:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 2.08, y: 2.08, z: 0}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 130000000100130001000200130002000300130003000400130004000500130005000600130006000700130007000800130008000900130009000a0013000a000b0013000b000c0013000c000d0013000d000e0013000e000f0013000f001000130010001100110012001300
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 20
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 12
+      format: 2
+      dimension: 4
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 320
+    _typelessdata: b81e05c047e1fabf00000000ffffffffd7a304c0cccc00c000000000ffffffff333303c0333303c000000000ffffffffcccc00c0d7a304c000000000ffffffff47e1fabfb81e05c000000000ffffffff47e1fa3fb81e05c000000000ffffffffcccc0040d7a304c000000000ffffffff33330340333303c000000000ffffffffd7a30440cccc00c000000000ffffffffb81e054047e1fabf00000000ffffffffb81e054047e1fa3f00000000ffffffffd7a30440cccc004000000000ffffffff333303403333034000000000ffffffffcccc0040d7a3044000000000ffffffff47e1fa3fb81e054000000000ffffffff47e1fabfb81e054000000000ffffffffcccc00c0d7a3044000000000ffffffff333303c03333034000000000ffffffffd7a304c0cccc004000000000ffffffffb81e05c047e1fa3f00000000ffffffff
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 2.08, y: 2.08, z: 0}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+  m_MeshLodInfo:
+    serializedVersion: 2
+    m_LodSelectionCurve:
+      serializedVersion: 1
+      m_LodSlope: 0
+      m_LodBias: 0
+    m_NumLevels: 1
+    m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80ec06fee25cd6d4c804919d06615557, type: 3}
+  m_Name: slab
+  m_EditorClassIdentifier: Radial.Gameplay::_Project.Content.SlicedShape
+  id: slab
+  whole: {fileID: -8202340493094244391}
+  grid: {x: 16, y: 16}
+  cellSize: {x: 0.26, y: 0.26}
+  origin: {x: -2.08, y: -2.08}
+  area: 17.294825
+  circleRadius: 0
+  colliderParts:
+  - Points:
+    - {x: -2.08, y: -2.08}
+    - {x: 2.08, y: -2.08}
+    - {x: 2.08, y: 2.08}
+    - {x: -2.08, y: 2.08}
+  fragments:
+  - LocalPosition: {x: -1.9499999, y: -1.9499998}
+    Size: {x: 0.26, y: 0.2600001}
+    Mesh: 0
+    Cell: {x: 0, y: 0}
+  - LocalPosition: {x: -1.6899999, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 0}
+  - LocalPosition: {x: -1.43, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 0}
+  - LocalPosition: {x: -1.17, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 0}
+  - LocalPosition: {x: -0.90999997, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 0}
+  - LocalPosition: {x: -0.65, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 0}
+  - LocalPosition: {x: -0.39, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 0}
+  - LocalPosition: {x: -0.13, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 0}
+  - LocalPosition: {x: 0.13, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 0}
+  - LocalPosition: {x: 0.39, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 0}
+  - LocalPosition: {x: 0.65, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 0}
+  - LocalPosition: {x: 0.90999997, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 0}
+  - LocalPosition: {x: 1.17, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 0}
+  - LocalPosition: {x: 1.43, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 0}
+  - LocalPosition: {x: 1.6899999, y: -1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 0}
+  - LocalPosition: {x: 1.9499998, y: -1.9499999}
+    Size: {x: 0.2600001, y: 0.26}
+    Mesh: 1
+    Cell: {x: 15, y: 0}
+  - LocalPosition: {x: -1.9499999, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 1}
+  - LocalPosition: {x: -1.6899999, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 1}
+  - LocalPosition: {x: -1.43, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 1}
+  - LocalPosition: {x: -1.17, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 1}
+  - LocalPosition: {x: -0.90999997, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 1}
+  - LocalPosition: {x: -0.65, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 1}
+  - LocalPosition: {x: -0.39, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 1}
+  - LocalPosition: {x: -0.13, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 1}
+  - LocalPosition: {x: 0.13, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 1}
+  - LocalPosition: {x: 0.39, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 1}
+  - LocalPosition: {x: 0.65, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 1}
+  - LocalPosition: {x: 0.90999997, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 1}
+  - LocalPosition: {x: 1.17, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 1}
+  - LocalPosition: {x: 1.43, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 1}
+  - LocalPosition: {x: 1.6899999, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 1}
+  - LocalPosition: {x: 1.9499999, y: -1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 1}
+  - LocalPosition: {x: -1.9499999, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 2}
+  - LocalPosition: {x: -1.6899999, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 2}
+  - LocalPosition: {x: -1.43, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 2}
+  - LocalPosition: {x: -1.17, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 2}
+  - LocalPosition: {x: -0.90999997, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 2}
+  - LocalPosition: {x: -0.65, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 2}
+  - LocalPosition: {x: -0.39, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 2}
+  - LocalPosition: {x: -0.13, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 2}
+  - LocalPosition: {x: 0.13, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 2}
+  - LocalPosition: {x: 0.39, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 2}
+  - LocalPosition: {x: 0.65, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 2}
+  - LocalPosition: {x: 0.90999997, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 2}
+  - LocalPosition: {x: 1.17, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 2}
+  - LocalPosition: {x: 1.43, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 2}
+  - LocalPosition: {x: 1.6899999, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 2}
+  - LocalPosition: {x: 1.9499999, y: -1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 2}
+  - LocalPosition: {x: -1.9499999, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 3}
+  - LocalPosition: {x: -1.6899999, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 3}
+  - LocalPosition: {x: -1.43, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 3}
+  - LocalPosition: {x: -1.17, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 3}
+  - LocalPosition: {x: -0.90999997, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 3}
+  - LocalPosition: {x: -0.65, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 3}
+  - LocalPosition: {x: -0.39, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 3}
+  - LocalPosition: {x: -0.13, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 3}
+  - LocalPosition: {x: 0.13, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 3}
+  - LocalPosition: {x: 0.39, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 3}
+  - LocalPosition: {x: 0.65, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 3}
+  - LocalPosition: {x: 0.90999997, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 3}
+  - LocalPosition: {x: 1.17, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 3}
+  - LocalPosition: {x: 1.43, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 3}
+  - LocalPosition: {x: 1.6899999, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 3}
+  - LocalPosition: {x: 1.9499999, y: -1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 3}
+  - LocalPosition: {x: -1.9499999, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 4}
+  - LocalPosition: {x: -1.6899999, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 4}
+  - LocalPosition: {x: -1.43, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 4}
+  - LocalPosition: {x: -1.17, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 4}
+  - LocalPosition: {x: -0.90999997, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 4}
+  - LocalPosition: {x: -0.65, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 4}
+  - LocalPosition: {x: -0.39, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 4}
+  - LocalPosition: {x: -0.13, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 4}
+  - LocalPosition: {x: 0.13, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 4}
+  - LocalPosition: {x: 0.39, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 4}
+  - LocalPosition: {x: 0.65, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 4}
+  - LocalPosition: {x: 0.90999997, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 4}
+  - LocalPosition: {x: 1.17, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 4}
+  - LocalPosition: {x: 1.43, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 4}
+  - LocalPosition: {x: 1.6899999, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 4}
+  - LocalPosition: {x: 1.9499999, y: -0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 4}
+  - LocalPosition: {x: -1.9499999, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 5}
+  - LocalPosition: {x: -1.6899999, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 5}
+  - LocalPosition: {x: -1.43, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 5}
+  - LocalPosition: {x: -1.17, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 5}
+  - LocalPosition: {x: -0.90999997, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 5}
+  - LocalPosition: {x: -0.65, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 5}
+  - LocalPosition: {x: -0.39, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 5}
+  - LocalPosition: {x: -0.13, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 5}
+  - LocalPosition: {x: 0.13, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 5}
+  - LocalPosition: {x: 0.39, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 5}
+  - LocalPosition: {x: 0.65, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 5}
+  - LocalPosition: {x: 0.90999997, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 5}
+  - LocalPosition: {x: 1.17, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 5}
+  - LocalPosition: {x: 1.43, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 5}
+  - LocalPosition: {x: 1.6899999, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 5}
+  - LocalPosition: {x: 1.9499999, y: -0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 5}
+  - LocalPosition: {x: -1.9499999, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 6}
+  - LocalPosition: {x: -1.6899999, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 6}
+  - LocalPosition: {x: -1.43, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 6}
+  - LocalPosition: {x: -1.17, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 6}
+  - LocalPosition: {x: -0.90999997, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 6}
+  - LocalPosition: {x: -0.65, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 6}
+  - LocalPosition: {x: -0.39, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 6}
+  - LocalPosition: {x: -0.13, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 6}
+  - LocalPosition: {x: 0.13, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 6}
+  - LocalPosition: {x: 0.39, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 6}
+  - LocalPosition: {x: 0.65, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 6}
+  - LocalPosition: {x: 0.90999997, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 6}
+  - LocalPosition: {x: 1.17, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 6}
+  - LocalPosition: {x: 1.43, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 6}
+  - LocalPosition: {x: 1.6899999, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 6}
+  - LocalPosition: {x: 1.9499999, y: -0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 6}
+  - LocalPosition: {x: -1.9499999, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 7}
+  - LocalPosition: {x: -1.6899999, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 7}
+  - LocalPosition: {x: -1.43, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 7}
+  - LocalPosition: {x: -1.17, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 7}
+  - LocalPosition: {x: -0.90999997, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 7}
+  - LocalPosition: {x: -0.65, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 7}
+  - LocalPosition: {x: -0.39, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 7}
+  - LocalPosition: {x: -0.13, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 7}
+  - LocalPosition: {x: 0.13, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 7}
+  - LocalPosition: {x: 0.39, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 7}
+  - LocalPosition: {x: 0.65, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 7}
+  - LocalPosition: {x: 0.90999997, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 7}
+  - LocalPosition: {x: 1.17, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 7}
+  - LocalPosition: {x: 1.43, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 7}
+  - LocalPosition: {x: 1.6899999, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 7}
+  - LocalPosition: {x: 1.9499999, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 7}
+  - LocalPosition: {x: -1.9499999, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 8}
+  - LocalPosition: {x: -1.6899999, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 8}
+  - LocalPosition: {x: -1.43, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 8}
+  - LocalPosition: {x: -1.17, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 8}
+  - LocalPosition: {x: -0.90999997, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 8}
+  - LocalPosition: {x: -0.65, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 8}
+  - LocalPosition: {x: -0.39, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 8}
+  - LocalPosition: {x: -0.13, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 8}
+  - LocalPosition: {x: 0.13, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 8}
+  - LocalPosition: {x: 0.39, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 8}
+  - LocalPosition: {x: 0.65, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 8}
+  - LocalPosition: {x: 0.90999997, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 8}
+  - LocalPosition: {x: 1.17, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 8}
+  - LocalPosition: {x: 1.43, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 8}
+  - LocalPosition: {x: 1.6899999, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 8}
+  - LocalPosition: {x: 1.9499999, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 8}
+  - LocalPosition: {x: -1.9499999, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 9}
+  - LocalPosition: {x: -1.6899999, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 9}
+  - LocalPosition: {x: -1.43, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 9}
+  - LocalPosition: {x: -1.17, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 9}
+  - LocalPosition: {x: -0.90999997, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 9}
+  - LocalPosition: {x: -0.65, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 9}
+  - LocalPosition: {x: -0.39, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 9}
+  - LocalPosition: {x: -0.13, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 9}
+  - LocalPosition: {x: 0.13, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 9}
+  - LocalPosition: {x: 0.39, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 9}
+  - LocalPosition: {x: 0.65, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 9}
+  - LocalPosition: {x: 0.90999997, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 9}
+  - LocalPosition: {x: 1.17, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 9}
+  - LocalPosition: {x: 1.43, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 9}
+  - LocalPosition: {x: 1.6899999, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 9}
+  - LocalPosition: {x: 1.9499999, y: 0.39}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 9}
+  - LocalPosition: {x: -1.9499999, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 10}
+  - LocalPosition: {x: -1.6899999, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 10}
+  - LocalPosition: {x: -1.43, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 10}
+  - LocalPosition: {x: -1.17, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 10}
+  - LocalPosition: {x: -0.90999997, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 10}
+  - LocalPosition: {x: -0.65, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 10}
+  - LocalPosition: {x: -0.39, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 10}
+  - LocalPosition: {x: -0.13, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 10}
+  - LocalPosition: {x: 0.13, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 10}
+  - LocalPosition: {x: 0.39, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 10}
+  - LocalPosition: {x: 0.65, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 10}
+  - LocalPosition: {x: 0.90999997, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 10}
+  - LocalPosition: {x: 1.17, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 10}
+  - LocalPosition: {x: 1.43, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 10}
+  - LocalPosition: {x: 1.6899999, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 10}
+  - LocalPosition: {x: 1.9499999, y: 0.65}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 10}
+  - LocalPosition: {x: -1.9499999, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 11}
+  - LocalPosition: {x: -1.6899999, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 11}
+  - LocalPosition: {x: -1.43, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 11}
+  - LocalPosition: {x: -1.17, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 11}
+  - LocalPosition: {x: -0.90999997, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 11}
+  - LocalPosition: {x: -0.65, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 11}
+  - LocalPosition: {x: -0.39, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 11}
+  - LocalPosition: {x: -0.13, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 11}
+  - LocalPosition: {x: 0.13, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 11}
+  - LocalPosition: {x: 0.39, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 11}
+  - LocalPosition: {x: 0.65, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 11}
+  - LocalPosition: {x: 0.90999997, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 11}
+  - LocalPosition: {x: 1.17, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 11}
+  - LocalPosition: {x: 1.43, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 11}
+  - LocalPosition: {x: 1.6899999, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 11}
+  - LocalPosition: {x: 1.9499999, y: 0.90999997}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 11}
+  - LocalPosition: {x: -1.9499999, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 12}
+  - LocalPosition: {x: -1.6899999, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 12}
+  - LocalPosition: {x: -1.43, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 12}
+  - LocalPosition: {x: -1.17, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 12}
+  - LocalPosition: {x: -0.90999997, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 12}
+  - LocalPosition: {x: -0.65, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 12}
+  - LocalPosition: {x: -0.39, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 12}
+  - LocalPosition: {x: -0.13, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 12}
+  - LocalPosition: {x: 0.13, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 12}
+  - LocalPosition: {x: 0.39, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 12}
+  - LocalPosition: {x: 0.65, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 12}
+  - LocalPosition: {x: 0.90999997, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 12}
+  - LocalPosition: {x: 1.17, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 12}
+  - LocalPosition: {x: 1.43, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 12}
+  - LocalPosition: {x: 1.6899999, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 12}
+  - LocalPosition: {x: 1.9499999, y: 1.17}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 12}
+  - LocalPosition: {x: -1.9499999, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 13}
+  - LocalPosition: {x: -1.6899999, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 13}
+  - LocalPosition: {x: -1.43, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 13}
+  - LocalPosition: {x: -1.17, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 13}
+  - LocalPosition: {x: -0.90999997, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 13}
+  - LocalPosition: {x: -0.65, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 13}
+  - LocalPosition: {x: -0.39, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 13}
+  - LocalPosition: {x: -0.13, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 13}
+  - LocalPosition: {x: 0.13, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 13}
+  - LocalPosition: {x: 0.39, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 13}
+  - LocalPosition: {x: 0.65, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 13}
+  - LocalPosition: {x: 0.90999997, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 13}
+  - LocalPosition: {x: 1.17, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 13}
+  - LocalPosition: {x: 1.43, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 13}
+  - LocalPosition: {x: 1.6899999, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 13}
+  - LocalPosition: {x: 1.9499999, y: 1.43}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 13}
+  - LocalPosition: {x: -1.9499999, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 0, y: 14}
+  - LocalPosition: {x: -1.6899999, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 14}
+  - LocalPosition: {x: -1.43, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 14}
+  - LocalPosition: {x: -1.17, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 14}
+  - LocalPosition: {x: -0.90999997, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 14}
+  - LocalPosition: {x: -0.65, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 14}
+  - LocalPosition: {x: -0.39, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 14}
+  - LocalPosition: {x: -0.13, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 14}
+  - LocalPosition: {x: 0.13, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 14}
+  - LocalPosition: {x: 0.39, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 14}
+  - LocalPosition: {x: 0.65, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 14}
+  - LocalPosition: {x: 0.90999997, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 14}
+  - LocalPosition: {x: 1.17, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 14}
+  - LocalPosition: {x: 1.43, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 14}
+  - LocalPosition: {x: 1.6899999, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 14}
+  - LocalPosition: {x: 1.9499999, y: 1.6899999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 15, y: 14}
+  - LocalPosition: {x: -1.9499999, y: 1.9499998}
+    Size: {x: 0.26, y: 0.2600001}
+    Mesh: 2
+    Cell: {x: 0, y: 15}
+  - LocalPosition: {x: -1.6899999, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 15}
+  - LocalPosition: {x: -1.43, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 15}
+  - LocalPosition: {x: -1.17, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 15}
+  - LocalPosition: {x: -0.90999997, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 15}
+  - LocalPosition: {x: -0.65, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 15}
+  - LocalPosition: {x: -0.39, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 15}
+  - LocalPosition: {x: -0.13, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 15}
+  - LocalPosition: {x: 0.13, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 15}
+  - LocalPosition: {x: 0.39, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 15}
+  - LocalPosition: {x: 0.65, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 15}
+  - LocalPosition: {x: 0.90999997, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 15}
+  - LocalPosition: {x: 1.17, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 15}
+  - LocalPosition: {x: 1.43, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 13, y: 15}
+  - LocalPosition: {x: 1.6899999, y: 1.9499999}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: -1
+    Cell: {x: 14, y: 15}
+  - LocalPosition: {x: 1.9499998, y: 1.9499999}
+    Size: {x: 0.2600001, y: 0.26}
+    Mesh: 3
+    Cell: {x: 15, y: 15}
+  edges:
+  - Vertices:
+    - {x: -0.13, y: 0.12999988}
+    - {x: -0.13, y: -0.01000011}
+    - {x: -0.12250006, y: -0.0625}
+    - {x: -0.12286341, y: 0.12999988}
+    - {x: -0.12286341, y: 0.12999976}
+    - {x: -0.12250006, y: -0.0625}
+    - {x: -0.100000024, y: -0.10000014}
+    - {x: -0.10172069, y: 0.12999988}
+    - {x: -0.10172069, y: 0.12999976}
+    - {x: -0.100000024, y: -0.10000014}
+    - {x: -0.06249988, y: -0.12250018}
+    - {x: -0.066726565, y: 0.12999988}
+    - {x: -0.066726565, y: 0.13}
+    - {x: -0.06249988, y: -0.12250018}
+    - {x: -0.00999999, y: -0.13000011}
+    - {x: -0.017722726, y: 0.12999988}
+    - {x: -0.017722726, y: 0.12999988}
+    - {x: -0.00999999, y: -0.13000011}
+    - {x: 0.13, y: -0.13000011}
+    - {x: 0.13, y: 0.12999988}
+    Triangles: 000000000200000001000000000000000300000002000000040000000600000005000000040000000700000006000000080000000a00000009000000080000000b0000000a0000000c0000000e0000000d0000000c0000000f0000000e000000100000001200000011000000100000001300000012000000
+  - Vertices:
+    - {x: -0.12999988, y: -0.13}
+    - {x: 0.01000011, y: -0.13}
+    - {x: -0.12999988, y: 0.00999999}
+    - {x: -0.13, y: 0.01000011}
+    - {x: 0.01000011, y: -0.13}
+    - {x: 0.0625, y: -0.12250006}
+    - {x: -0.12999988, y: 0.067177534}
+    - {x: -0.12999988, y: 0.06717765}
+    - {x: 0.0625, y: -0.12250006}
+    - {x: 0.10000014, y: -0.100000024}
+    - {x: -0.12999988, y: 0.12331724}
+    - {x: -0.12999976, y: 0.12331712}
+    - {x: 0.10000014, y: -0.100000024}
+    - {x: 0.12250018, y: -0.06249988}
+    - {x: -0.07872212, y: 0.13}
+    - {x: -0.12999976, y: 0.13}
+    - {x: -0.07872212, y: 0.13}
+    - {x: 0.12250018, y: -0.06249988}
+    - {x: 0.13000011, y: -0.00999999}
+    - {x: -0.018571258, y: 0.13}
+    - {x: -0.018571258, y: 0.13}
+    - {x: 0.13000011, y: -0.00999999}
+    - {x: 0.13000011, y: 0.13}
+    Triangles: 000000000200000001000000030000000500000004000000030000000600000005000000070000000900000008000000070000000a000000090000000b0000000d0000000c0000000b0000000e0000000d0000000b0000000f0000000e000000100000001200000011000000100000001300000012000000140000001600000015000000
+  - Vertices:
+    - {x: -0.13, y: 0.01000011}
+    - {x: -0.13, y: -0.12999988}
+    - {x: -0.12973559, y: -0.13}
+    - {x: -0.13, y: 0.01000011}
+    - {x: -0.12973559, y: -0.12999988}
+    - {x: -0.12895262, y: -0.12999988}
+    - {x: -0.13, y: 0.01000011}
+    - {x: -0.12895262, y: -0.12999988}
+    - {x: -0.12765658, y: -0.12999988}
+    - {x: -0.13, y: 0.01000011}
+    - {x: -0.12765658, y: -0.12999988}
+    - {x: -0.1258415, y: -0.13}
+    - {x: -0.13, y: 0.01000011}
+    - {x: -0.1258415, y: -0.12999988}
+    - {x: 0.00999999, y: -0.12999988}
+    - {x: -0.13, y: 0.01000011}
+    - {x: 0.00999999, y: -0.12999988}
+    - {x: 0.012083054, y: -0.12999988}
+    - {x: -0.13, y: 0.01000011}
+    - {x: 0.012083054, y: -0.12999988}
+    - {x: 0.014189482, y: -0.12999988}
+    - {x: -0.13, y: 0.01000011}
+    - {x: 0.014189601, y: -0.12999988}
+    - {x: 0.016343594, y: -0.12999988}
+    - {x: -0.13, y: 0.01000011}
+    - {x: 0.016343594, y: -0.12999988}
+    - {x: 0.018571377, y: -0.12999988}
+    - {x: -0.13, y: 0.01000011}
+    - {x: 0.018571377, y: -0.12999988}
+    - {x: 0.13, y: -0.12999988}
+    - {x: 0.13, y: 0.01000011}
+    - {x: -0.13, y: 0.01000011}
+    - {x: 0.13, y: 0.01000011}
+    - {x: 0.13, y: 0.013287306}
+    - {x: -0.13, y: 0.01000011}
+    - {x: 0.13, y: 0.013287306}
+    - {x: 0.13, y: 0.015666008}
+    - {x: -0.13, y: 0.01000011}
+    - {x: 0.13, y: 0.015666008}
+    - {x: 0.13, y: 0.017147303}
+    - {x: -0.13, y: 0.01000011}
+    - {x: 0.13, y: 0.017147303}
+    - {x: 0.13, y: 0.017722845}
+    - {x: -0.13, y: 0.01000011}
+    - {x: 0.13, y: 0.017722845}
+    - {x: 0.13, y: 0.13000011}
+    - {x: -0.00999999, y: 0.13000011}
+    - {x: -0.13, y: 0.01000011}
+    - {x: -0.00999999, y: 0.13000011}
+    - {x: -0.06249988, y: 0.12250018}
+    - {x: -0.13, y: 0.01000011}
+    - {x: -0.06249988, y: 0.12250018}
+    - {x: -0.100000024, y: 0.10000014}
+    - {x: -0.100000024, y: 0.10000014}
+    - {x: -0.12250006, y: 0.0625}
+    - {x: -0.13, y: 0.01000011}
+    Triangles: 000000000200000001000000030000000500000004000000060000000800000007000000090000000b0000000a0000000c0000000e0000000d0000000f0000001100000010000000120000001400000013000000150000001700000016000000180000001a000000190000001b0000001d0000001c0000001b0000001e0000001d0000001f0000002100000020000000220000002400000023000000250000002700000026000000280000002a000000290000002b0000002d0000002c0000002b0000002e0000002d0000002f0000003100000030000000320000003400000033000000350000003700000036000000
+  - Vertices:
+    - {x: 0.13000011, y: -0.13}
+    - {x: 0.13000011, y: 0.00999999}
+    - {x: -0.12999988, y: 0.00999999}
+    - {x: -0.12999988, y: -0.13}
+    - {x: -0.12999988, y: 0.00999999}
+    - {x: 0.13000011, y: 0.00999999}
+    - {x: 0.12250018, y: 0.06249988}
+    - {x: -0.12999988, y: 0.059307456}
+    - {x: -0.12999988, y: 0.059307456}
+    - {x: 0.12250018, y: 0.06249988}
+    - {x: 0.10000014, y: 0.100000024}
+    - {x: -0.12999988, y: 0.09498799}
+    - {x: -0.12999976, y: 0.09498799}
+    - {x: 0.10000014, y: 0.100000024}
+    - {x: 0.0625, y: 0.12250006}
+    - {x: -0.12999988, y: 0.11720836}
+    - {x: -0.12999988, y: 0.11720836}
+    - {x: 0.0625, y: 0.12250006}
+    - {x: 0.01000011, y: 0.13}
+    - {x: -0.12999988, y: 0.1258415}
+    - {x: -0.13, y: 0.1258415}
+    - {x: 0.01000011, y: 0.13}
+    - {x: -0.12999988, y: 0.13}
+    Triangles: 000000000200000001000000000000000300000002000000040000000600000005000000040000000700000006000000080000000a00000009000000080000000b0000000a0000000c0000000e0000000d0000000c0000000f0000000e000000100000001200000011000000100000001300000012000000140000001600000015000000

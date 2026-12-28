@@ -1,0 +1,449 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &-1659850643642368730
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: beam
+  serializedVersion: 12
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 54
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 20
+    localAABB:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 1.82, y: 0.26, z: 0}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 130000000100130001000200130002000300130003000400130004000500130005000600130006000700130007000800130008000900130009000a0013000a000b0013000b000c0013000c000d0013000d000e0013000e000f0013000f001000130010001100110012001300
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 20
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 12
+      format: 2
+      dimension: 4
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 320
+    _typelessdata: c3f5e8bf3d0a57be00000000ffffffff5d8fe8bfa4706dbe00000000ffffffff2a5ce7bfa3707dbe00000000ffffffff295ce5bf1e8583be00000000ffffffff5d8fe2bfb81e85be00000000ffffffff5d8fe23fb81e85be00000000ffffffff295ce53f1e8583be00000000ffffffff2a5ce73fa3707dbe00000000ffffffff5d8fe83fa4706dbe00000000ffffffffc3f5e83f3d0a57be00000000ffffffffc3f5e83f3d0a573e00000000ffffffff5d8fe83fa4706d3e00000000ffffffff2a5ce73fa3707d3e00000000ffffffff295ce53f1e85833e00000000ffffffff5d8fe23fb81e853e00000000ffffffff5d8fe2bfb81e853e00000000ffffffff295ce5bf1e85833e00000000ffffffff2a5ce7bfa3707d3e00000000ffffffff5d8fe8bfa4706d3e00000000ffffffffc3f5e8bf3d0a573e00000000ffffffff
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 1.82, y: 0.26, z: 0}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+  m_MeshLodInfo:
+    serializedVersion: 2
+    m_LodSelectionCurve:
+      serializedVersion: 1
+      m_LodSlope: 0
+      m_LodBias: 0
+    m_NumLevels: 1
+    m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80ec06fee25cd6d4c804919d06615557, type: 3}
+  m_Name: beam
+  m_EditorClassIdentifier: Radial.Gameplay::_Project.Content.SlicedShape
+  id: beam
+  whole: {fileID: -1659850643642368730}
+  grid: {x: 14, y: 2}
+  cellSize: {x: 0.26000002, y: 0.26}
+  origin: {x: -1.82, y: -0.26}
+  area: 1.890925
+  circleRadius: 0
+  colliderParts:
+  - Points:
+    - {x: -1.82, y: -0.26}
+    - {x: 1.82, y: -0.26}
+    - {x: 1.82, y: 0.26}
+    - {x: -1.82, y: 0.26}
+  fragments:
+  - LocalPosition: {x: -1.69, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: 0
+    Cell: {x: 0, y: 0}
+  - LocalPosition: {x: -1.4300001, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 0}
+  - LocalPosition: {x: -1.17, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 0}
+  - LocalPosition: {x: -0.90999997, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 0}
+  - LocalPosition: {x: -0.65, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 0}
+  - LocalPosition: {x: -0.39, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 0}
+  - LocalPosition: {x: -0.12999992, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 0}
+  - LocalPosition: {x: 0.1300001, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 0}
+  - LocalPosition: {x: 0.3900001, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 0}
+  - LocalPosition: {x: 0.6500001, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 0}
+  - LocalPosition: {x: 0.91000015, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 0}
+  - LocalPosition: {x: 1.1700002, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 0}
+  - LocalPosition: {x: 1.4300002, y: -0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 0}
+  - LocalPosition: {x: 1.69, y: -0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: 1
+    Cell: {x: 13, y: 0}
+  - LocalPosition: {x: -1.69, y: 0.13}
+    Size: {x: 0.2600001, y: 0.26}
+    Mesh: 2
+    Cell: {x: 0, y: 1}
+  - LocalPosition: {x: -1.4300001, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 1, y: 1}
+  - LocalPosition: {x: -1.17, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 2, y: 1}
+  - LocalPosition: {x: -0.90999997, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 3, y: 1}
+  - LocalPosition: {x: -0.65, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 4, y: 1}
+  - LocalPosition: {x: -0.39, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 5, y: 1}
+  - LocalPosition: {x: -0.12999992, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 6, y: 1}
+  - LocalPosition: {x: 0.1300001, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 7, y: 1}
+  - LocalPosition: {x: 0.3900001, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 8, y: 1}
+  - LocalPosition: {x: 0.6500001, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 9, y: 1}
+  - LocalPosition: {x: 0.91000015, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 10, y: 1}
+  - LocalPosition: {x: 1.1700002, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 11, y: 1}
+  - LocalPosition: {x: 1.4300002, y: 0.13}
+    Size: {x: 0.26000002, y: 0.26}
+    Mesh: -1
+    Cell: {x: 12, y: 1}
+  - LocalPosition: {x: 1.69, y: 0.13}
+    Size: {x: 0.26, y: 0.26}
+    Mesh: 3
+    Cell: {x: 13, y: 1}
+  edges:
+  - Vertices:
+    - {x: -0.13, y: 0.13}
+    - {x: -0.13, y: -0.08}
+    - {x: -0.12687504, y: -0.10187501}
+    - {x: -0.12851489, y: 0.13}
+    - {x: -0.12851489, y: 0.13}
+    - {x: -0.12687504, y: -0.10187501}
+    - {x: -0.11750007, y: -0.11749999}
+    - {x: -0.12426233, y: 0.13}
+    - {x: -0.12426233, y: 0.13}
+    - {x: -0.11750007, y: -0.11749999}
+    - {x: -0.10187495, y: -0.12687498}
+    - {x: -0.117349386, y: 0.13000001}
+    - {x: -0.117349386, y: 0.13}
+    - {x: -0.10187495, y: -0.12687498}
+    - {x: -0.08000004, y: -0.13}
+    - {x: -0.10765958, y: 0.13}
+    - {x: -0.10765958, y: 0.13}
+    - {x: -0.08000004, y: -0.13}
+    - {x: 0.13, y: -0.13}
+    - {x: 0.13, y: 0.13000001}
+    Triangles: 000000000200000001000000000000000300000002000000040000000600000005000000040000000700000006000000080000000a00000009000000080000000b0000000a0000000c0000000e0000000d0000000c0000000f0000000e000000100000001200000011000000100000001300000012000000
+  - Vertices:
+    - {x: -0.12999988, y: -0.13}
+    - {x: 0.08000004, y: -0.13}
+    - {x: -0.12999988, y: -0.102506965}
+    - {x: -0.13, y: -0.102506965}
+    - {x: 0.08000004, y: -0.13}
+    - {x: 0.10187495, y: -0.12687498}
+    - {x: -0.12999988, y: -0.09690258}
+    - {x: -0.12999988, y: -0.096902594}
+    - {x: 0.10187495, y: -0.12687498}
+    - {x: 0.11750007, y: -0.11749999}
+    - {x: -0.12999988, y: -0.08628532}
+    - {x: -0.12999988, y: -0.08628532}
+    - {x: 0.11750007, y: -0.11749999}
+    - {x: 0.12687504, y: -0.10187501}
+    - {x: -0.12999988, y: -0.07066508}
+    - {x: -0.12999988, y: -0.07066508}
+    - {x: 0.12687504, y: -0.10187501}
+    - {x: 0.13, y: -0.08}
+    - {x: -0.12999988, y: -0.050000012}
+    - {x: -0.12999988, y: -0.050000012}
+    - {x: 0.13, y: -0.08}
+    - {x: 0.13, y: 0.13}
+    - {x: -0.12999988, y: 0.13}
+    Triangles: 000000000200000001000000030000000500000004000000030000000600000005000000070000000900000008000000070000000a000000090000000b0000000d0000000c0000000b0000000e0000000d0000000f00000011000000100000000f0000001200000011000000130000001500000014000000130000001600000015000000
+  - Vertices:
+    - {x: -0.13, y: 0.08}
+    - {x: -0.13, y: -0.13}
+    - {x: -0.12851489, y: -0.13}
+    - {x: -0.13, y: 0.08}
+    - {x: -0.12851489, y: -0.13}
+    - {x: -0.12426233, y: -0.13}
+    - {x: -0.13, y: 0.08}
+    - {x: -0.12426233, y: -0.13}
+    - {x: -0.117349386, y: -0.12999998}
+    - {x: -0.13, y: 0.08}
+    - {x: -0.117349386, y: -0.13}
+    - {x: -0.10765958, y: -0.13}
+    - {x: -0.13, y: 0.08}
+    - {x: -0.10765958, y: -0.13}
+    - {x: 0.13, y: -0.12999998}
+    - {x: 0.13, y: 0.045961007}
+    - {x: -0.13, y: 0.08}
+    - {x: 0.13, y: 0.045961007}
+    - {x: 0.13, y: 0.046392113}
+    - {x: -0.13, y: 0.08}
+    - {x: 0.13, y: 0.046392113}
+    - {x: 0.13, y: 0.047208816}
+    - {x: -0.13, y: 0.08}
+    - {x: 0.13, y: 0.04720883}
+    - {x: 0.13, y: 0.048410386}
+    - {x: -0.13, y: 0.08}
+    - {x: 0.13, y: 0.048410386}
+    - {x: 0.12999988, y: 0.050000012}
+    - {x: -0.13, y: 0.08}
+    - {x: 0.13, y: 0.049999997}
+    - {x: 0.12999988, y: 0.08}
+    - {x: -0.13, y: 0.08}
+    - {x: 0.13, y: 0.08}
+    - {x: 0.13, y: 0.081563845}
+    - {x: -0.13, y: 0.08}
+    - {x: 0.13, y: 0.081563845}
+    - {x: 0.13, y: 0.082687795}
+    - {x: -0.13, y: 0.08}
+    - {x: 0.13, y: 0.082687795}
+    - {x: 0.13, y: 0.08337428}
+    - {x: -0.13, y: 0.08}
+    - {x: 0.13, y: 0.08337428}
+    - {x: 0.13, y: 0.083621174}
+    - {x: -0.13, y: 0.08}
+    - {x: 0.13, y: 0.083621174}
+    - {x: 0.13000011, y: 0.13}
+    - {x: -0.08000004, y: 0.13}
+    - {x: -0.13, y: 0.08}
+    - {x: -0.08000004, y: 0.13}
+    - {x: -0.10187495, y: 0.12687498}
+    - {x: -0.13, y: 0.08}
+    - {x: -0.10187495, y: 0.12687498}
+    - {x: -0.11750007, y: 0.11749999}
+    - {x: -0.11750007, y: 0.11749999}
+    - {x: -0.12687504, y: 0.10187501}
+    - {x: -0.13, y: 0.08}
+    Triangles: 000000000200000001000000030000000500000004000000060000000800000007000000090000000b0000000a0000000c0000000e0000000d0000000c0000000f0000000e000000100000001200000011000000130000001500000014000000160000001800000017000000190000001b0000001a0000001c0000001e0000001d0000001f0000002100000020000000220000002400000023000000250000002700000026000000280000002a000000290000002b0000002d0000002c0000002b0000002e0000002d0000002f0000003100000030000000320000003400000033000000350000003700000036000000
+  - Vertices:
+    - {x: 0.13, y: -0.13}
+    - {x: 0.13, y: 0.08}
+    - {x: -0.12999988, y: 0.08}
+    - {x: -0.12999988, y: -0.13}
+    - {x: -0.12999988, y: 0.08}
+    - {x: 0.13, y: 0.08}
+    - {x: 0.12687504, y: 0.10187501}
+    - {x: -0.12999988, y: 0.100329965}
+    - {x: -0.12999988, y: 0.100329965}
+    - {x: 0.12687504, y: 0.10187501}
+    - {x: 0.11750007, y: 0.11749999}
+    - {x: -0.12999988, y: 0.11494142}
+    - {x: -0.12999988, y: 0.11494142}
+    - {x: 0.11750007, y: 0.11749999}
+    - {x: 0.10187495, y: 0.12687498}
+    - {x: -0.12999988, y: 0.123865694}
+    - {x: -0.12999988, y: 0.123865694}
+    - {x: 0.10187495, y: 0.12687498}
+    - {x: 0.08000004, y: 0.13}
+    - {x: -0.12999988, y: 0.1270752}
+    - {x: -0.13, y: 0.1270752}
+    - {x: 0.08000004, y: 0.13}
+    - {x: -0.12999988, y: 0.13}
+    Triangles: 000000000200000001000000000000000300000002000000040000000600000005000000040000000700000006000000080000000a00000009000000080000000b0000000a0000000c0000000e0000000d0000000c0000000f0000000e000000100000001200000011000000100000001300000012000000140000001600000015000000

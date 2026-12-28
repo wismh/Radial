@@ -117,13 +117,21 @@ namespace _Project.Tests
             return seeds;
         }
 
+        [Test]
+        public void Step_AboveCeiling_TearsNothing()
+        {
+            _simulation.TrySpawn(Row(1), 0, At(0f, 101f), out int owner);
+            Step(new float2(0f, 99.5f), balloon: new float2(0f, -50f));
+            Assert.That(_simulation.Tally(owner).IsTouched, Is.False);
+        }
+
         private static BodyPose At(float x, float y) => new() { Position = new float2(x, y) };
 
         private StepResult Step(float2 hole, float2 balloon)
         {
             var input = new StepInput
             {
-                Hole = new HoleField { Center = hole, FieldRadius = 4f, DiscRadius = 1.2f, Strength = 1f },
+                Hole = new HoleField { Center = hole, FieldRadius = 4f, DiscRadius = 1.2f, Strength = 1f, Ceiling = 100f },
                 Balloon = new BalloonShape
                 {
                     Envelope = balloon, EnvelopeRadius = 0.4f, Basket = balloon - new float2(0f, 0.7f), BasketRadius = 0.15f,

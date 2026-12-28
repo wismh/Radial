@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 
 namespace _Project.Save
 {
@@ -7,10 +8,15 @@ namespace _Project.Save
     {
         public int Version { get; set; }
 
-        public float MasterVolume { get; set; } = 1f;
+        /// <summary>Level to play now, from zero.</summary>
+        public int LevelIndex { get; set; }
 
-        public float MusicVolume { get; set; } = 1f;
+        public Dictionary<int, int> BestScores { get; set; } = new();
 
-        public float SfxVolume { get; set; } = 1f;
+        public bool IsSoundOn { get; set; } = true;
+
+        public bool IsVibrationOn { get; set; } = true;
+
+        public bool IsShakeOn { get; set; } = true;
     }
 }

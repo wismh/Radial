@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 983e50e7d2076bf46bf6b576989fb2ab, type: 3}
+  m_Name: GameplayConfig
+  m_EditorClassIdentifier: Radial.Gameplay::_Project.Run.GameplayConfig
+  climbSpeed: 2.27
+  balloonHeight: 0.25
+  dragMultiplier: 1.15
+  threatDistance: 1.5
+  exitDistance: 1.5
+  hole:
+    FieldRadius: 4
+    DiscRadius: 1.2
+    BodyRadius: 1
+    FollowTime: 0.04
+    Leash: 2.5
+  fragments:
+    PullEdge: 27
+    PullCore: 90
+    Swirl: 14
+    Drag: 1.6
+    MaxSpeed: 16
+    PullSpread: 0.12
+    MaxSpin: 180
+    SwallowTime: 0.25
+    WallBounce: 0.25
+  fragmentCapacity: 8192
+  obstacleCapacity: 384

@@ -198,7 +198,7 @@ namespace _Project.Tests
         }
 
         private static HoleField Hole(float2 center) =>
-            new() { Center = center, FieldRadius = 4f, DiscRadius = 1.2f, Strength = 1f };
+            new() { Center = center, FieldRadius = 4f, DiscRadius = 1.2f, Strength = 1f, Ceiling = 100f };
 
         private static Fragment Pulled(float2 position, float2 velocity) => new()
         {
