@@ -172,8 +172,13 @@ namespace _Project.Run
 
         private async UniTaskVoid OpenLater<TScreen>(float seconds) where TScreen : BaseScreen
         {
+            RunPhase phase = _session.Phase;
             await UniTask.Delay(TimeSpan.FromSeconds(seconds), cancellationToken: _lifetime.Token);
-            await _screens.OpenScreen<TScreen>();
+
+            if (_session.Phase == phase)
+            {
+                await _screens.OpenScreen<TScreen>();
+            }
         }
     }
 }

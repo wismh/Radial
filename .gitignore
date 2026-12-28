@@ -30,3 +30,6 @@ _template_guids.json
 # local only
 steam_appid.txt
 /Docs/
+
+# Left by the test runner when a PlayMode run is interrupted
+/Assets/InitTestScene*

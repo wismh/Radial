@@ -20,6 +20,7 @@ namespace _Project.Run
     public sealed class RunReferee : IInitializable, IDisposable
     {
         private const float MinImpactSpeed = 3f;
+        private const float MinFreeSeconds = 0.15f;
 
         private readonly GameplayConfig _config;
         private readonly RunSession _session;
@@ -35,9 +36,10 @@ namespace _Project.Run
         private readonly FeelDirector _feel;
         private readonly Cooldown _threatCooldown = new(0.3f);
         private readonly Cooldown _exitCooldown = new(0.4f);
-        private readonly Cooldown _impactCooldown = new(0.25f);
         private readonly Cooldown _touchCooldown = new(0.05f);
         private readonly Cooldown _clearCooldown = new(0.07f);
+
+        private float _secondsWithoutWall;
 
         public RunReferee(
             GameplayConfig config,
@@ -99,7 +101,6 @@ namespace _Project.Run
         {
             _threatCooldown.Tick(dt);
             _exitCooldown.Tick(dt);
-            _impactCooldown.Tick(dt);
             _touchCooldown.Tick(dt);
             _clearCooldown.Tick(dt);
 
@@ -115,7 +116,7 @@ namespace _Project.Run
             _score.Add(step.Absorbed * ScoreCounter.PerFragment);
             _popups.Add(step.Absorbed * ScoreCounter.PerFragment);
             Warn(step);
-            ReactToWall();
+            ReactToWall(dt);
 
             if (step.BalloonHit)
             {
@@ -142,9 +143,14 @@ namespace _Project.Run
             }
         }
 
-        private void ReactToWall()
+        /// <summary>A hit is a new contact: leaning on a wall or sliding along it is silent.</summary>
+        private void ReactToWall(float dt)
         {
-            if (_hole.ImpactSpeed < MinImpactSpeed || !_impactCooldown.TryUse())
+            float free = _secondsWithoutWall;
+            bool isTouching = math.any(_hole.Contact != float2.zero);
+            _secondsWithoutWall = isTouching ? 0f : free + dt;
+
+            if (!isTouching || free < MinFreeSeconds || _hole.ImpactSpeed < MinImpactSpeed)
             {
                 return;
             }
