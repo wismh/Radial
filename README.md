@@ -3,7 +3,7 @@
 A hot-air balloon climbs through white obstacles. Drag the black hole to shred and swallow them before a fragment
 touches the balloon.
 
-This branch is the 3D version. The rules, physics and levels are those of the 2D one on `main`: they live in one
+The rules, physics and levels are those of the 2D version (branch `feature/game`): they live in one
 plane, and everything around that plane got volume.
 
 Unity 6000.3.29f1, URP. Open `Assets/_Project/Scenes/MainScene.unity` (or `BootstrapScene`) and press Play in a
