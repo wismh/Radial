@@ -1,0 +1,29 @@
+{
+    "name": "Radial.Tests.EditMode",
+    "rootNamespace": "_Project",
+    "references": [
+        "Radial.Domain",
+        "Radial.Simulation",
+        "Radial.Gameplay",
+        "Radial.Editor",
+        "Unity.Mathematics",
+        "Unity.Collections",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

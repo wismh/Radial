@@ -1,0 +1,28 @@
+{
+    "name": "Radial.Gameplay",
+    "rootNamespace": "_Project",
+    "references": [
+        "Radial.Domain",
+        "Radial.Simulation",
+        "Radial.Generated",
+        "Zenject",
+        "UniTask",
+        "DOTween.Modules",
+        "MyToolkit.Runtime",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "Unity.Mathematics",
+        "Unity.Collections",
+        "Unity.Burst"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
