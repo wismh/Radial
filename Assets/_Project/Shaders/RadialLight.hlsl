@@ -8,8 +8,8 @@
 // The whole obstacle and its fragments go through the same function, so the switch between them is invisible.
 half3 RadialLight(half3 color, float3 normal)
 {
-    const half3 air = half3(0.47, 0.62, 0.62);
-    half lit = saturate(dot(normalize(normal), _MainLightPosition.xyz) * 0.8 + 0.4);
+    const half3 air = half3(0.4, 0.55, 0.57);
+    half lit = saturate(dot(normalize(normal), _MainLightPosition.xyz) * 0.9 + 0.33);
     return color * lerp(air, 1, lit);
 }
 

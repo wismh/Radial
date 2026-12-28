@@ -3,7 +3,10 @@
 A hot-air balloon climbs through white obstacles. Drag the black hole to shred and swallow them before a fragment
 touches the balloon.
 
-Unity 6000.3.29f1, URP 2D. Open `Assets/_Project/Scenes/MainScene.unity` (or `BootstrapScene`) and press Play in a
+This branch is the 3D version. The rules, physics and levels are those of the 2D one on `main`: they live in one
+plane, and everything around that plane got volume.
+
+Unity 6000.3.29f1, URP. Open `Assets/_Project/Scenes/MainScene.unity` (or `BootstrapScene`) and press Play in a
 portrait Game view. The mouse works as the finger.
 
 ## How to play
@@ -25,9 +28,16 @@ portrait Game view. The mouse works as the finger.
 `RunLoop` holds the order of a frame, `RunReferee` the rules, `FeelProfile` (an asset) what each event looks, sounds and
 feels like.
 
-**Fracture.** `Tools > Radial > Rebuild Shapes` cuts every shape into cells in the Editor. Full cells share one quad and
+**Fracture.** `Tools > Radial > Rebuild Shapes` cuts every shape into cells in the Editor. Full cells share one cube and
 are drawn with instancing; cells cut by the outline keep their own mesh and go into one dynamic mesh. An obstacle shows
 its whole model until the first bite.
+
+**Volume.** Front faces lie in the plane of the rules (z = 0), the body goes 0.52 away from the player. `PlaneFrustum` is
+an off-axis perspective: the plane fills the screen exactly, so a finger, a border and a collider are where they look,
+while upper and lower sides open up with depth. Balls get a dome, also cut into closed pieces. The tumbling, the hop and
+the fall into the funnel (`TumbleMotion`) are drawn only and never decide who wins.
+
+**Models.** `Tools > Radial > Rebuild Models` makes the funnel, the balloon and the clouds by code (`ModelBaker`).
 
 **Fragments.** Each has its own velocity. The hole only adds a pull towards its current centre, so on a turn a fragment
 bends its way instead of following the finger.
