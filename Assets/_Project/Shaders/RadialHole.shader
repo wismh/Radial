@@ -3,7 +3,7 @@ Shader "Radial/Hole"
 {
     Properties
     {
-        _Sizes ("Field radius, disc radius, quad size, wave", Vector) = (3.6, 1.2, 7.8, 0)
+        _Sizes ("Field radius, disc radius, quad size, wave", Vector) = (3, 1, 6.6, 0)
         _Shape ("Scale, spin, pulse, intake", Vector) = (1, 0, 0, 0)
         _RingTop ("Ring top", Color) = (0.60, 0.93, 0.80, 1)
         _RingBottom ("Ring bottom", Color) = (0.894, 1, 0.729, 1)

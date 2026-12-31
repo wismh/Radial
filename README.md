@@ -75,7 +75,8 @@ A block (`x` is −5…5, `y` counts from the bottom of the block):
 
 - Shapes: `tile cube slab brick beam beam_short ray ball_s ball_m ball_l hex triangle cross bracket`
 - Motion: `slideX slideY rotate pendulum`. Activation: `onEnterScreen distanceToBalloon onTouched delay`.
-- `Tools > Radial > Validate Content` reports typos, overlaps, thin walls and blocks that are too heavy. `Tools > Radial > Block Preview` draws a block.
+- `Tools > Radial > Validate Content` reports typos, overlaps, thin walls and blocks that are too heavy.
+  `Tools > Radial > Block Preview` draws a block.
 
 ## Android
 

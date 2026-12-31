@@ -83,9 +83,7 @@ namespace _Project.Simulation
         private static void TryCapture(
             ref Fragment fragment, in BodyPose body, in HoleField hole, in FragmentSettings settings)
         {
-            bool inside = math.distancesq(fragment.Position, hole.Center) < hole.FieldRadius * hole.FieldRadius;
-
-            if (!inside || fragment.Position.y > hole.Ceiling)
+            if (!hole.Pulls(fragment.Position) || fragment.Position.y > hole.Ceiling)
             {
                 return;
             }
@@ -101,8 +99,7 @@ namespace _Project.Simulation
         private static void Pull(ref Fragment fragment, in HoleField hole, in FragmentSettings settings, float dt)
         {
             float2 acceleration = Acceleration(fragment.Position, fragment.Variation, hole, settings);
-            bool inField = math.distancesq(fragment.Position, hole.Center) < hole.FieldRadius * hole.FieldRadius;
-            float drag = inField ? settings.FieldDrag : settings.FreeDrag;
+            float drag = hole.Pulls(fragment.Position) ? settings.FieldDrag : settings.FreeDrag;
             float2 velocity = (fragment.Velocity + acceleration * dt) * math.exp(-drag * dt);
             float speed = math.length(velocity);
 
@@ -139,9 +136,7 @@ namespace _Project.Simulation
 
         private static void TryCommit(ref Fragment fragment, in HoleField hole)
         {
-            bool crossedRim = math.distancesq(fragment.Position, hole.Center) < hole.DiscRadius * hole.DiscRadius;
-
-            if (crossedRim)
+            if (hole.Swallows(fragment.Position))
             {
                 fragment.State = FragmentState.Committed;
                 fragment.Age = 0f;

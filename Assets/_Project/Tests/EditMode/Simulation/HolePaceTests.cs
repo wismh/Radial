@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using _Project.Simulation;
 using NUnit.Framework;
 using Unity.Collections;
@@ -80,7 +81,7 @@ namespace _Project.Tests
         {
             int torn = 0;
             float fastest = 0f;
-            var ways = new System.Collections.Generic.List<float>();
+            var ways = new List<float>();
 
             for (int i = 0; i < _fragments.Length; i++)
             {

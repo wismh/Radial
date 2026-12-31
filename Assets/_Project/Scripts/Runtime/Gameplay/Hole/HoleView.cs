@@ -5,7 +5,7 @@ namespace _Project.Hole
 {
     /// <summary>
     /// Draws the hole: a flat quad for the field, because the field is a rule and not a thing, and a funnel with a
-    /// rim. Everything speeds up with the intake, but the size never changes: it is the promise of what is safe.
+    /// rim. Everything speeds up with the intake, but nothing swells: the ring is the real reach of the hole.
     /// </summary>
     public sealed class HoleView : MonoBehaviour
     {

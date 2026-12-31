@@ -62,12 +62,6 @@ namespace _Project.Fragments
             ResizeEdgeMesh();
         }
 
-        /// <summary>Cubes drawn in the last frame.</summary>
-        public int DrawnCubes => _cubes.Length;
-
-        /// <summary>Vertices of edge pieces built in the last frame: the most expensive part of the picture.</summary>
-        public int DrawnEdgeVertices => _edgeVertices.Length;
-
         /// <param name="lean">Way of the falling fragments per unit of depth, the funnel leans the same.</param>
         public void Render(float2 lean, float2 viewCenter)
         {
