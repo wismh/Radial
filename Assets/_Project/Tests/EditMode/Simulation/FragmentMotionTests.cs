@@ -35,7 +35,7 @@ namespace _Project.Tests
         [Test]
         public void Acceleration_CloserToTheHole_IsStronger()
         {
-            float edge = math.length(FragmentMotion.Acceleration(new float2(3.9f, 0f), 0.5f, Hole(0f), Settings));
+            float edge = math.length(FragmentMotion.Acceleration(new float2(3.5f, 0f), 0.5f, Hole(0f), Settings));
             float core = math.length(FragmentMotion.Acceleration(new float2(0.5f, 0f), 0.5f, Hole(0f), Settings));
             Assert.That(edge, Is.EqualTo(Settings.PullEdge).Within(2f));
             Assert.That(core, Is.GreaterThan(edge * 2f));
@@ -44,7 +44,7 @@ namespace _Project.Tests
         [Test]
         public void Acceleration_OutsideTheField_IsZero()
         {
-            float2 pull = FragmentMotion.Acceleration(new float2(5.5f, 0f), 0.5f, Hole(0f), Settings);
+            float2 pull = FragmentMotion.Acceleration(new float2(3.7f, 0f), 0.5f, Hole(0f), Settings);
             Assert.That(math.length(pull), Is.Zero);
         }
 
@@ -64,14 +64,14 @@ namespace _Project.Tests
                 float2 before = fragment.Velocity;
                 Step(ref fragment, Hole(new float2(-3f, 1f)));
                 float change = math.length(fragment.Velocity - before);
-                float allowed = strongest * Dt + math.length(before) * (1f - math.exp(-Settings.Drag * Dt));
+                float allowed = strongest * Dt + math.length(before) * (1f - math.exp(-Settings.FieldDrag * Dt));
                 Assert.That(change, Is.LessThanOrEqualTo(allowed + 1e-3f), $"step {steps}");
                 turned = fragment.Velocity.x < 0f;
                 steps++;
             }
 
             Assert.That(turned, Is.True, "the fragment must come back to the hole");
-            Assert.That(steps, Is.GreaterThan(6), "a turn within a tenth of a second looks like a rail");
+            Assert.That(steps, Is.GreaterThan(3), "a turn within a frame or two looks like a rail");
         }
 
         [Test]
@@ -79,12 +79,12 @@ namespace _Project.Tests
         {
             Fragment fragment = Pulled(float2.zero, new float2(9f, 0f));
 
-            for (int i = 0; i < 6; i++)
+            for (int i = 0; i < 3; i++)
             {
                 Step(ref fragment, Hole(new float2(-3f, 0f)));
             }
 
-            Assert.That(fragment.Position.x, Is.GreaterThan(0.4f));
+            Assert.That(fragment.Position.x, Is.GreaterThan(0.2f));
         }
 
         [Test]
@@ -96,9 +96,9 @@ namespace _Project.Tests
         }
 
         [Test]
-        public void Step_FromFieldEdge_ReachesTheRimAsFastAsInTheVideo()
+        public void Step_FromFieldEdge_ReachesTheRimFastButNotAtOnce()
         {
-            Fragment fragment = Pulled(new float2(0f, 3.95f), float2.zero);
+            Fragment fragment = Pulled(new float2(0f, 3.55f), float2.zero);
             float time = 0f;
 
             while (fragment.State == FragmentState.Pulled && time < 2f)
@@ -107,7 +107,7 @@ namespace _Project.Tests
                 time += Dt;
             }
 
-            Assert.That(time, Is.InRange(0.3f, 0.55f));
+            Assert.That(time, Is.InRange(0.2f, 0.45f));
         }
 
         [Test]
@@ -136,7 +136,7 @@ namespace _Project.Tests
         }
 
         [Test]
-        public void Step_HoleLeft_FragmentDriftsAndNeverReturnsToItsBody()
+        public void Step_HoleLeft_FragmentStopsNearbyAndNeverReturnsToItsBody()
         {
             Fragment fragment = Pulled(float2.zero, new float2(5f, 0f));
 
@@ -147,7 +147,7 @@ namespace _Project.Tests
 
             Assert.That(fragment.State, Is.EqualTo(FragmentState.Pulled));
             Assert.That(fragment.IsDangerous, Is.True);
-            Assert.That(fragment.Position.x, Is.GreaterThan(2f));
+            Assert.That(fragment.Position.x, Is.InRange(0.1f, 1f));
             Assert.That(math.length(fragment.Velocity), Is.LessThan(0.1f));
         }
 
@@ -178,7 +178,7 @@ namespace _Project.Tests
             _walls.Dispose();
             _walls = new NativeArray<WallSegment>(
                 new[] { new WallSegment(new float2(1.7f, 0f), new float2(0.3f, 20f), 0f) }, Allocator.Persistent);
-            Fragment fragment = Pulled(new float2(3.5f, 0f), new float2(-16f, 0f));
+            Fragment fragment = Pulled(new float2(3.3f, 0f), new float2(-16f, 0f));
 
             for (int i = 0; i < 300; i++)
             {
@@ -198,7 +198,7 @@ namespace _Project.Tests
         }
 
         private static HoleField Hole(float2 center) =>
-            new() { Center = center, FieldRadius = 4f, DiscRadius = 1.2f, Strength = 1f, Ceiling = 100f };
+            new() { Center = center, FieldRadius = 3.6f, DiscRadius = 1.2f, Ceiling = 100f };
 
         private static Fragment Pulled(float2 position, float2 velocity) => new()
         {

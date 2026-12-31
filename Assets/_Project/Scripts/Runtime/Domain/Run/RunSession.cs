@@ -14,8 +14,6 @@ namespace _Project.Run
 
         public RunPhase Phase { get; private set; } = RunPhase.Ready;
 
-        public LossReason LossReason { get; private set; }
-
         public int LevelIndex { get; private set; }
 
         public float Progress { get; private set; }
@@ -28,7 +26,6 @@ namespace _Project.Run
             }
 
             LevelIndex = levelIndex;
-            LossReason = LossReason.None;
             Progress = 0f;
             _length = length;
             Enter(RunPhase.Ready);
@@ -59,14 +56,13 @@ namespace _Project.Run
             }
         }
 
-        public void Lose(LossReason reason)
+        public void Lose()
         {
             if (Phase != RunPhase.Playing)
             {
                 return;
             }
 
-            LossReason = reason;
             Enter(RunPhase.Lost);
         }
 

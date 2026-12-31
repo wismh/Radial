@@ -75,7 +75,6 @@ namespace _Project.Tests
                     Center = new float2(math.sin(t) * 3f, math.sin(t * 2f) * 2f + 6f),
                     FieldRadius = 20f,
                     DiscRadius = 0.1f,
-                    Strength = 1f,
                     Ceiling = 100f,
                 },
                 Balloon = new BalloonShape { Envelope = new float2(0f, -50f), Basket = new float2(0f, -51f) },

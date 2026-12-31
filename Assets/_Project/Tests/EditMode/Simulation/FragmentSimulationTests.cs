@@ -131,7 +131,7 @@ namespace _Project.Tests
         {
             var input = new StepInput
             {
-                Hole = new HoleField { Center = hole, FieldRadius = 4f, DiscRadius = 1.2f, Strength = 1f, Ceiling = 100f },
+                Hole = new HoleField { Center = hole, FieldRadius = 4f, DiscRadius = 1.2f, Ceiling = 100f },
                 Balloon = new BalloonShape
                 {
                     Envelope = balloon, EnvelopeRadius = 0.4f, Basket = balloon - new float2(0f, 0.7f), BasketRadius = 0.15f,

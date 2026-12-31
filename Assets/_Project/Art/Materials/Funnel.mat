@@ -26,12 +26,11 @@ Material:
     m_Ints: []
     m_Floats: []
     m_Colors:
-    - _Axis: {r: 1, g: 0, b: 0, a: 0}
     - _BladeLight: {r: 0.871, g: 0.875, b: 0.886, a: 1}
     - _Core: {r: 0.008, g: 0.101999976, b: 0.11799998, a: 1}
+    - _Lean: {r: 0, g: 0, b: 0, a: 0}
     - _RimDark: {r: 0.024, g: 0, b: 0, a: 1}
     - _RimRed: {r: 0.733, g: 0.18799996, b: 0.18799996, a: 1}
     - _Shape: {r: 1, g: 0, b: 0, a: 0}
-    - _State: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

@@ -5,11 +5,8 @@ namespace _Project.Feel
         FirstTouch,
         ObstacleCleared,
         BlockCleared,
-        HoleHitWall,
-        HoleNearEdge,
         BalloonThreatened,
-        LostByHit,
-        LostByHole,
+        Lost,
         Finished,
     }
 }

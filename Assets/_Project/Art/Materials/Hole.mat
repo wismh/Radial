@@ -26,16 +26,10 @@ Material:
     m_Ints: []
     m_Floats: []
     m_Colors:
-    - _BladeLight: {r: 0.871, g: 0.875, b: 0.886, a: 1}
-    - _Core: {r: 0.008, g: 0.101999976, b: 0.11799998, a: 1}
     - _Glow: {r: 1, g: 0.96, b: 0.82, a: 1}
-    - _Phases: {r: 0, g: 0, b: 0, a: 0}
-    - _RimDark: {r: 0.024, g: 0, b: 0, a: 1}
-    - _RimRed: {r: 0.733, g: 0.18799996, b: 0.18799996, a: 1}
     - _RingBottom: {r: 0.894, g: 1, b: 0.729, a: 1}
     - _RingTop: {r: 0.6, g: 0.93, b: 0.8, a: 1}
+    - _Shape: {r: 1, g: 0, b: 0, a: 0}
     - _Sizes: {r: 4, g: 1.2, b: 9, a: 1}
-    - _Squash: {r: 1, g: 0, b: 0, a: 0}
-    - _State: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

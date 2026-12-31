@@ -126,7 +126,7 @@ namespace _Project.Run
             PlaceBalloon();
 
             ViewBounds view = _camera.View;
-            _hole.Step(view, rise, _walls, dt);
+            _hole.Step(view, rise, dt);
             _stage.Step(view);
 
             _obstacles.Drive(view, _balloon.Position, dt);
@@ -135,7 +135,7 @@ namespace _Project.Run
 
             StepResult result = _fragments.Step(CreateInput(view, dt), _config.Fragments, _walls.Walls);
             _obstacles.Settle(_hole.Position, dt);
-            _referee.Judge(result, view, _climbed, dt);
+            _referee.Judge(result, _climbed, dt);
             return result.Absorbed;
         }
 

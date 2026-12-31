@@ -16,7 +16,6 @@ namespace _Project.Run
         [SerializeField] private float dragMultiplier = 1.15f;
         [Header("Warnings")]
         [SerializeField] private float threatDistance = 1.5f;
-        [SerializeField] private float exitDistance = 1.5f;
         [Header("Matter")]
         [SerializeField] private HoleSettings hole = HoleSettings.Default;
         [SerializeField] private FragmentSettings fragments = FragmentSettings.Default;
@@ -30,8 +29,6 @@ namespace _Project.Run
         public float DragMultiplier => dragMultiplier;
 
         public float ThreatDistance => threatDistance;
-
-        public float ExitDistance => exitDistance;
 
         public HoleSettings Hole => hole;
 

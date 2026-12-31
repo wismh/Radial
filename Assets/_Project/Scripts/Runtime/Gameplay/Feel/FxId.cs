@@ -5,9 +5,7 @@ namespace _Project.Feel
         None,
         Crack,
         Ring,
-        WallSpark,
         BalloonPop,
-        HoleCollapse,
         Confetti,
     }
 }

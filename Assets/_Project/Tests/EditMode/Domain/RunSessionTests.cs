@@ -21,11 +21,10 @@ namespace _Project.Tests
         {
             _session.Start();
             _session.Travel(50f);
-            _session.Lose(LossReason.BalloonHit);
+            _session.Lose();
             _session.Prepare(3, 100f);
 
             Assert.That(_session.Phase, Is.EqualTo(RunPhase.Ready));
-            Assert.That(_session.LossReason, Is.EqualTo(LossReason.None));
             Assert.That(_session.Progress, Is.Zero);
             Assert.That(_session.LevelIndex, Is.EqualTo(3));
         }
@@ -37,20 +36,18 @@ namespace _Project.Tests
             Assert.Throws<InvalidOperationException>(() => _session.Start());
         }
 
-        [TestCase(LossReason.BalloonHit)]
-        [TestCase(LossReason.HoleLeftScreen)]
-        public void Lose_WhilePlaying_KeepsReason(LossReason reason)
+        [Test]
+        public void Lose_WhilePlaying_EndsTheRun()
         {
             _session.Start();
-            _session.Lose(reason);
+            _session.Lose();
             Assert.That(_session.Phase, Is.EqualTo(RunPhase.Lost));
-            Assert.That(_session.LossReason, Is.EqualTo(reason));
         }
 
         [Test]
         public void Lose_BeforeStart_IsIgnored()
         {
-            _session.Lose(LossReason.BalloonHit);
+            _session.Lose();
             Assert.That(_session.Phase, Is.EqualTo(RunPhase.Ready));
         }
 
@@ -59,9 +56,8 @@ namespace _Project.Tests
         {
             _session.Start();
             _session.Travel(100f);
-            _session.Lose(LossReason.BalloonHit);
+            _session.Lose();
             Assert.That(_session.Phase, Is.EqualTo(RunPhase.Finished));
-            Assert.That(_session.LossReason, Is.EqualTo(LossReason.None));
         }
 
         [Test]
@@ -78,7 +74,7 @@ namespace _Project.Tests
         {
             _session.Start();
             _session.Travel(20f);
-            _session.Lose(LossReason.BalloonHit);
+            _session.Lose();
             _session.Travel(100f);
             Assert.That(_session.Phase, Is.EqualTo(RunPhase.Lost));
             Assert.That(_session.Progress, Is.EqualTo(0.2f));

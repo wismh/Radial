@@ -16,18 +16,16 @@ MonoBehaviour:
   balloonHeight: 0.25
   dragMultiplier: 1.15
   threatDistance: 1.5
-  exitDistance: 1.5
   hole:
-    FieldRadius: 4
+    FieldRadius: 3.6
     DiscRadius: 1.2
-    BodyRadius: 1
     FollowTime: 0.04
-    Leash: 2.5
   fragments:
-    PullEdge: 27
-    PullCore: 90
-    Swirl: 14
-    Drag: 1.6
+    PullEdge: 70
+    PullCore: 240
+    Swirl: 10
+    FieldDrag: 6
+    FreeDrag: 14
     MaxSpeed: 16
     PullSpread: 0.12
     MaxSpin: 180

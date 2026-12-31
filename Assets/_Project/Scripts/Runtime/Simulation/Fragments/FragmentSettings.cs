@@ -13,7 +13,11 @@ namespace _Project.Simulation
         public float PullCore;
         [Tooltip("Sideways acceleration: bends the paths into a spiral.")]
         public float Swirl;
-        public float Drag;
+        [Tooltip("Drag inside the field. Together with the pull it sets the pace at which matter keeps up with the hole.")]
+        public float FieldDrag;
+        [Tooltip("Drag outside the field. Strong: a fragment the hole ran away from stops where it was left.")]
+        public float FreeDrag;
+        [Tooltip("A step at this speed must stay shorter than half of the thinnest wall plus a fragment.")]
         public float MaxSpeed;
         [Tooltip("Share of the pull that differs between fragments; without it rows fly in perfect lines.")]
         [Range(0f, 0.5f)] public float PullSpread;
@@ -25,10 +29,11 @@ namespace _Project.Simulation
 
         public static FragmentSettings Default => new()
         {
-            PullEdge = 27f,
-            PullCore = 90f,
-            Swirl = 14f,
-            Drag = 1.6f,
+            PullEdge = 70f,
+            PullCore = 240f,
+            Swirl = 10f,
+            FieldDrag = 6f,
+            FreeDrag = 14f,
             MaxSpeed = 16f,
             PullSpread = 0.12f,
             MaxSpin = 180f,

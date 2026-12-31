@@ -8,7 +8,6 @@ namespace _Project.Hud
 {
     public sealed class LoseScreen : PopScreen
     {
-        [SerializeField] private TMP_Text reason;
         [SerializeField] private TMP_Text progress;
         [SerializeField] private Button retry;
 
@@ -33,9 +32,6 @@ namespace _Project.Hud
         public override void OnOpen()
         {
             base.OnOpen();
-            reason.text = _run.LossReason == LossReason.BalloonHit
-                ? "A fragment hit the balloon"
-                : "The black hole was left behind";
             progress.SetText("{0}%", Mathf.FloorToInt(_run.Progress * 100f));
         }
     }

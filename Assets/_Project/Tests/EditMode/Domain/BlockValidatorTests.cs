@@ -93,42 +93,6 @@ namespace _Project.Tests
             AssertError(With(new ObstacleDefinition("box", new Point2(0f, 5f), motion: still)), "period");
         }
 
-        [TestCase(2.6f, false)]
-        [TestCase(3.0f, true)]
-        public void HolePassage_GapBetweenWalls_IsCheckedAgainstMinimum(float gap, bool passable)
-        {
-            // Two walls close the whole width except for the gap in the middle.
-            float width = 6f;
-            var walls = new[]
-            {
-                new WallDefinition(new Point2(-(gap + width) / 2f, 5f), new Point2(width, 0.4f), 0f),
-                new WallDefinition(new Point2((gap + width) / 2f, 5f), new Point2(width, 0.4f), 0f),
-            };
-            Assert.That(HolePassage.Exists(walls, 10f), Is.EqualTo(passable));
-        }
-
-        [Test]
-        public void HolePassage_ZigZag_IsFound()
-        {
-            var walls = new[]
-            {
-                new WallDefinition(new Point2(-2f, 3f), new Point2(6f, 0.4f), 0f),
-                new WallDefinition(new Point2(2f, 7f), new Point2(6f, 0.4f), 0f),
-            };
-            Assert.That(HolePassage.Exists(walls, 10f), Is.True);
-        }
-
-        [Test]
-        public void HolePassage_ZigZagTooTight_IsNotFound()
-        {
-            var walls = new[]
-            {
-                new WallDefinition(new Point2(-2f, 3f), new Point2(6f, 0.4f), 0f),
-                new WallDefinition(new Point2(2f, 5f), new Point2(6f, 0.4f), 0f),
-            };
-            Assert.That(HolePassage.Exists(walls, 10f), Is.False);
-        }
-
         [Test]
         public void ContentValidator_BrokenReferences_AreReported()
         {

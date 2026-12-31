@@ -13,9 +13,6 @@ namespace _Project.Simulation
 
         public float2 Size;
 
-        /// <summary>Where it was torn off: the ghost flies from here.</summary>
-        public float2 CapturedAt;
-
         /// <summary>Radians.</summary>
         public float Rotation;
         public float Spin;

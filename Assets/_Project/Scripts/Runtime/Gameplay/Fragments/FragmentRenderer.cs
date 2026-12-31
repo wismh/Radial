@@ -33,8 +33,6 @@ namespace _Project.Fragments
 
         private NativeList<Matrix4x4> _cubes;
         private NativeList<Vector4> _cubeShades;
-        private NativeList<Matrix4x4> _ghosts;
-        private NativeList<Vector4> _ghostShades;
         private NativeList<MatterVertex> _edgeVertices;
         private NativeList<int> _edgeIndices;
         private int _vertexCapacity;
@@ -59,8 +57,6 @@ namespace _Project.Fragments
             int capacity = fragments.Fragments.Length;
             _cubes = new NativeList<Matrix4x4>(capacity, Allocator.Persistent);
             _cubeShades = new NativeList<Vector4>(capacity, Allocator.Persistent);
-            _ghosts = new NativeList<Matrix4x4>(512, Allocator.Persistent);
-            _ghostShades = new NativeList<Vector4>(512, Allocator.Persistent);
             _edgeVertices = new NativeList<MatterVertex>(capacity * 4, Allocator.Persistent);
             _edgeIndices = new NativeList<int>(capacity * 8, Allocator.Persistent);
             ResizeEdgeMesh();
@@ -73,7 +69,7 @@ namespace _Project.Fragments
         public int DrawnEdgeVertices => _edgeVertices.Length;
 
         /// <param name="lean">Way of the falling fragments per unit of depth, the funnel leans the same.</param>
-        public void Render(float2 hole, float2 lean, float2 viewCenter)
+        public void Render(float2 lean, float2 viewCenter)
         {
             new BuildMatterJob
             {
@@ -85,45 +81,38 @@ namespace _Project.Fragments
                 Pieces = _edges.Ranges,
                 Cubes = _cubes,
                 CubeShades = _cubeShades,
-                Ghosts = _ghosts,
-                GhostShades = _ghostShades,
                 EdgeVertices = _edgeVertices,
                 EdgeIndices = _edgeIndices,
-                Hole = hole,
                 Lean = lean,
                 DarkColor = _darkColor,
                 Count = _fragments.UsedLength,
             }.Run();
 
             var bounds = new Bounds(new Vector3(viewCenter.x, viewCenter.y, 0f), new Vector3(60f, 60f, 8f));
-            DrawInstances(_cubes, _cubeShades, _materials.Matter, bounds);
+            DrawCubes(bounds);
             DrawEdges(bounds);
-            DrawInstances(_ghosts, _ghostShades, _materials.Ghost, bounds);
         }
 
         public void Dispose()
         {
             _cubes.Dispose();
             _cubeShades.Dispose();
-            _ghosts.Dispose();
-            _ghostShades.Dispose();
             _edgeVertices.Dispose();
             _edgeIndices.Dispose();
             UnityEngine.Object.Destroy(_cube);
             UnityEngine.Object.Destroy(_edgeMesh);
         }
 
-        private void DrawInstances(
-            NativeList<Matrix4x4> instances, NativeList<Vector4> shades, Material material, Bounds bounds)
+        private void DrawCubes(Bounds bounds)
         {
-            var parameters = new RenderParams(material) { worldBounds = bounds, matProps = _properties };
+            var parameters = new RenderParams(_materials.Matter) { worldBounds = bounds, matProps = _properties };
 
-            for (int start = 0; start < instances.Length; start += BatchSize)
+            for (int start = 0; start < _cubes.Length; start += BatchSize)
             {
-                int count = Mathf.Min(BatchSize, instances.Length - start);
-                NativeArray<Vector4>.Copy(shades.AsArray(), start, _shades, 0, count);
+                int count = Mathf.Min(BatchSize, _cubes.Length - start);
+                NativeArray<Vector4>.Copy(_cubeShades.AsArray(), start, _shades, 0, count);
                 _properties.SetVectorArray(ShadeId, _shades);
-                Graphics.RenderMeshInstanced(parameters, _cube, 0, instances.AsArray(), count, start);
+                Graphics.RenderMeshInstanced(parameters, _cube, 0, _cubes.AsArray(), count, start);
             }
         }
 

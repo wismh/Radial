@@ -57,11 +57,6 @@ namespace _Project.Levels
                     return;
                 }
             }
-
-            if (!HolePassage.Exists(block.Walls, block.Height))
-            {
-                errors.Add($"dark walls leave no passage of {HolePassage.MinWidth:0.0} units for the hole");
-            }
         }
 
         private void ValidateObstacles(BlockDefinition block, List<string> errors)

@@ -3,9 +3,8 @@ Shader "Radial/Hole"
 {
     Properties
     {
-        _Sizes ("Field radius, disc radius, quad size, presence", Vector) = (4, 1.2, 9, 1)
-        _Phases ("Wave", Vector) = (0, 0, 0, 0)
-        _State ("Intake, alarm", Vector) = (0, 0, 0, 0)
+        _Sizes ("Field radius, disc radius, quad size, wave", Vector) = (3.6, 1.2, 7.8, 0)
+        _Shape ("Scale, spin, pulse, intake", Vector) = (1, 0, 0, 0)
         _RingTop ("Ring top", Color) = (0.60, 0.93, 0.80, 1)
         _RingBottom ("Ring bottom", Color) = (0.894, 1, 0.729, 1)
         _Glow ("Glow", Color) = (1, 0.96, 0.82, 1)
@@ -29,12 +28,12 @@ Shader "Radial/Hole"
 
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
 
-            #define WAVES 3
+            #define WAVES 3.0
+            #define WAVE_WAY 0.85
 
             CBUFFER_START(UnityPerMaterial)
                 float4 _Sizes;
-                float4 _Phases;
-                float4 _State;
+                float4 _Shape;
                 half4 _RingTop;
                 half4 _RingBottom;
                 half4 _Glow;
@@ -70,27 +69,24 @@ Shader "Radial/Hole"
                 float r = length(p);
                 float pixel = max(fwidth(p.x), 1e-4);
                 float field = _Sizes.x;
-                float presence = _Sizes.w;
                 half4 color = 0;
 
                 half3 ringColor = lerp(_RingBottom.rgb, _RingTop.rgb, saturate(p.y / field * 0.5 + 0.5));
 
                 // Waves are born on the ring and shrink towards the centre: "this way everything goes".
-                for (int i = 0; i < WAVES; i++)
-                {
-                    float phase = frac(_Phases.x + i / (float)WAVES);
-                    float radius = field * (1 - phase * 0.85);
-                    float alpha = Line(r - radius, lerp(0.022, 0.01, phase), pixel) * (1 - phase) * 0.55;
-                    color = Over(color, ringColor, alpha * presence);
-                }
+                // They are evenly spaced, so only the closest one has to be drawn.
+                float phase = (1 - r / field) / WAVE_WAY;
+                float toWave = (frac((phase - _Sizes.w) * WAVES + 0.5) - 0.5) / WAVES * WAVE_WAY * field;
+                float inside = step(0, phase) * saturate(1 - phase);
+                color = Over(color, ringColor, Line(toWave, lerp(0.022, 0.01, saturate(phase)), pixel) * inside * 0.55);
 
                 float ring = Line(r - field, 0.026, pixel);
                 float halo = exp(-abs(r - field) * 9) * 0.22;
-                color = Over(color, ringColor, max(ring, halo) * presence);
+                color = Over(color, ringColor, max(ring, halo));
 
                 float disc = _Sizes.y;
-                float glow = exp(-max(r - disc, 0) * lerp(5, 2.2, _State.x)) * _State.x * 0.55;
-                return Over(color, _Glow.rgb, glow * step(0.01, disc));
+                float glow = exp(-max(r - disc, 0) * lerp(5, 2.2, _Shape.w)) * _Shape.w * 0.55;
+                return Over(color, _Glow.rgb, glow);
             }
             ENDHLSL
         }

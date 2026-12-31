@@ -9,16 +9,11 @@ namespace _Project.Fragments
 {
     /// <summary>
     /// Turns fragments into draw data: matrices for full cells (they share one cube) and one dynamic mesh for edge
-    /// pieces. A torn fragment is one thing for the rules and two layers for the eye. Also makes ghosts: a pale copy
-    /// that shoots into the hole the moment a fragment is torn off, so the player sees a reaction while the fragment
-    /// itself is still gaining speed.
+    /// pieces. A torn fragment is one thing for the rules and two layers for the eye.
     /// </summary>
     [BurstCompile]
     internal struct BuildMatterJob : IJob
     {
-        private const float GhostSeconds = 0.13f;
-        private const float GhostAlpha = 0.55f;
-        private const int MaxGhosts = 512;
         private const float LayerSpread = 0.13f;
 
         [ReadOnly] public NativeArray<Fragment>.ReadOnly Fragments;
@@ -29,13 +24,10 @@ namespace _Project.Fragments
         [ReadOnly] public NativeArray<EdgeRange>.ReadOnly Pieces;
         public NativeList<Matrix4x4> Cubes;
 
-        /// <summary>Darkness, alpha, brightness, looseness of every cube.</summary>
+        /// <summary>Darkness, brightness, looseness of every cube.</summary>
         public NativeList<Vector4> CubeShades;
-        public NativeList<Matrix4x4> Ghosts;
-        public NativeList<Vector4> GhostShades;
         public NativeList<MatterVertex> EdgeVertices;
         public NativeList<int> EdgeIndices;
-        public float2 Hole;
 
         /// <summary>Way of the falling fragments per unit of depth.</summary>
         public float2 Lean;
@@ -46,8 +38,6 @@ namespace _Project.Fragments
         {
             Cubes.Clear();
             CubeShades.Clear();
-            Ghosts.Clear();
-            GhostShades.Clear();
             EdgeVertices.Clear();
             EdgeIndices.Clear();
 
@@ -62,11 +52,6 @@ namespace _Project.Fragments
                 }
 
                 AddMatter(fragment, Tumbles[i]);
-
-                if (fragment.State == FragmentState.Pulled && fragment.Age < GhostSeconds && Ghosts.Length < MaxGhosts)
-                {
-                    AddGhost(fragment);
-                }
             }
         }
 
@@ -100,23 +85,12 @@ namespace _Project.Fragments
             if (fragment.Mesh == Fragment.FullCell)
             {
                 Cubes.Add(ToMatrix(basis, position, new float3(fragment.Size, thickness)));
-                CubeShades.Add(new Vector4(look.Darkness, 1f, look.Brightness, looseness));
+                CubeShades.Add(new Vector4(look.Darkness, look.Brightness, looseness, 0f));
             }
             else
             {
                 AddEdge(look, basis, position, thickness, bulge, Pieces[fragment.Mesh]);
             }
-        }
-
-        private void AddGhost(in Fragment fragment)
-        {
-            float t = fragment.Age / GhostSeconds;
-            float scale = math.lerp(0.75f, 0.4f, t);
-            float2 position = math.lerp(fragment.CapturedAt, Hole, t * t * (3f - 2f * t));
-            var basis = new float3x3(quaternion.RotateZ(fragment.Rotation));
-            var size = new float3(fragment.Size, fragment.Size.x) * scale;
-            Ghosts.Add(ToMatrix(basis, new float3(position, 0f), size));
-            GhostShades.Add(new Vector4(0f, GhostAlpha * (1f - t), 1f, 0f));
         }
 
         private static Matrix4x4 ToMatrix(in float3x3 basis, float3 position, float3 size) => new float4x4(

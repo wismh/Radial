@@ -1,12 +1,11 @@
-// Body of the hole: a rim with a spiral that runs down the funnel. Drawn below all matter and without depth, so
-// fragments are never cut by it. The model has radius 1.2; the innermost rings come first in the mesh.
+// Body of the hole: a rim with a spiral that runs down the funnel. Drawn over dark walls and below the matter. It clears
+// the depth under itself, so fragments are cut neither by it nor by a wall the hole is passing over. The model has radius 1.2; the innermost rings come first in the mesh.
 Shader "Radial/Funnel"
 {
     Properties
     {
-        _Shape ("Scale, spin, pulse, squash", Vector) = (1, 0, 0, 0)
-        _Axis ("Squash axis xy, lean xy", Vector) = (1, 0, 0, 0)
-        _State ("Intake, alarm", Vector) = (0, 0, 0, 0)
+        _Shape ("Scale, spin, pulse, intake", Vector) = (1, 0, 0, 0)
+        _Lean ("Lean: xy", Vector) = (0, 0, 0, 0)
         _RimDark ("Rim calm", Color) = (0.024, 0, 0, 1)
         _RimRed ("Rim pulse", Color) = (0.733, 0.188, 0.188, 1)
         _BladeLight ("Blade", Color) = (0.871, 0.875, 0.886, 1)
@@ -16,8 +15,14 @@ Shader "Radial/Funnel"
     SubShader
     {
         Tags { "RenderPipeline" = "UniversalPipeline" "Queue" = "Background+210" "RenderType" = "Opaque" }
-        ZWrite Off
+        ZWrite On
         ZTest Always
+        Stencil
+        {
+            // Shadows of the matter do not fall into the hole.
+            Ref 1
+            Pass Replace
+        }
 
         Pass
         {
@@ -34,8 +39,7 @@ Shader "Radial/Funnel"
 
             CBUFFER_START(UnityPerMaterial)
                 float4 _Shape;
-                float4 _Axis;
-                float4 _State;
+                float4 _Lean;
                 half4 _RimDark;
                 half4 _RimRed;
                 half4 _BladeLight;
@@ -62,11 +66,9 @@ Shader "Radial/Funnel"
                 output.local = p;
                 output.normal = input.normal;
 
-                // Flattened against a wall, then leaned along the look.
-                float2 along = _Axis.xy * dot(p, _Axis.xy);
-                p = along / (1 + 1.6 * _Shape.w) + (p - along) / (1 - 0.6 * _Shape.w);
-                p += _Axis.zw * max(input.position.z, 0);
+                p += _Lean.xy * max(input.position.z, 0);
                 output.position = TransformObjectToHClip(float3(p, input.position.z) * _Shape.x);
+                output.position.z = UNITY_RAW_FAR_CLIP_VALUE * output.position.w;
                 return output;
             }
 
@@ -86,7 +88,6 @@ Shader "Radial/Funnel"
                 spiral = RadialLight(spiral, input.normal) * lerp(0.55, 1.1, smoothstep(0.3, 1, unit));
 
                 float pulse = 0.5 - 0.5 * cos(_Shape.z * TWO_PI);
-                pulse = max(pulse, _State.y * (0.5 + 0.5 * pulse));
                 half3 rim = lerp(_RimDark.rgb, _RimRed.rgb, pulse);
                 float3 toEye = float3(0, 0.5, -0.87);
                 float gloss = pow(saturate(dot(normalize(input.normal), normalize(_MainLightPosition.xyz + toEye))), 24);

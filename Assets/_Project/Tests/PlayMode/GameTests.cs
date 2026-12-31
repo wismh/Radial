@@ -4,6 +4,7 @@ using _Project.Balloon;
 using _Project.Hole;
 using _Project.Run;
 using _Project.Save;
+using _Project.Simulation;
 using _Project.World;
 using NUnit.Framework;
 using Unity.Mathematics;
@@ -22,6 +23,8 @@ namespace _Project.Tests
         private const string Backup = ".before-tests";
 
         private Mouse _mouse;
+        private InputSettings.BackgroundBehavior _background;
+        private InputSettings.EditorInputBehaviorInPlayMode _editorInput;
         private DiContainer _container;
 
         private static string SavePath => Path.Combine(Application.persistentDataPath, GameSaveInstaller.SaveFileName);
@@ -37,6 +40,7 @@ namespace _Project.Tests
         {
             HideSave();
             DestroyProjectContext();
+            ListenWithoutFocus();
             _mouse = InputSystem.AddDevice<Mouse>("Test mouse");
             yield return SceneManager.LoadSceneAsync("MainScene");
             _container = Object.FindFirstObjectByType<SceneContext>().Container;
@@ -47,6 +51,8 @@ namespace _Project.Tests
         public IEnumerator TearDown()
         {
             InputSystem.RemoveDevice(_mouse);
+            InputSystem.settings.backgroundBehavior = _background;
+            InputSystem.settings.editorInputBehaviorInPlayMode = _editorInput;
             DestroyProjectContext();
             yield return SceneManager.LoadSceneAsync("BootstrapScene");
             DestroyProjectContext();
@@ -78,7 +84,6 @@ namespace _Project.Tests
             // The hole is taken aside at once: the block must reach the balloon untouched in the middle.
             yield return Point(new Vector2(0f, 0f), true);
             yield return WaitFor(RunPhase.Lost, 20f);
-            Assert.That(Session.LossReason, Is.EqualTo(LossReason.BalloonHit));
 
             Flow.LoadCurrentLevel();
             Assert.That(Session.Phase, Is.EqualTo(RunPhase.Ready));
@@ -116,13 +121,16 @@ namespace _Project.Tests
         }
 
         [UnityTest]
-        public IEnumerator HoleBelowTheScreen_Playing_LosesWithItsOwnReason()
+        public IEnumerator Drag_IntoADarkWall_HoleGoesThrough()
         {
+            var hole = _container.Resolve<HoleController>();
             yield return Start();
-            float2 balloon = _container.Resolve<BalloonView>().Position;
-            _container.Resolve<HoleController>().Place(balloon - new float2(0f, 12f));
-            yield return WaitFor(RunPhase.Lost, 1f);
-            Assert.That(Session.LossReason, Is.EqualTo(LossReason.HoleLeftScreen));
+            float2 position = hole.Position;
+            var wall = new WallSegment(position + new float2(1.6f, 0f), new float2(0.4f, 40f), 0f);
+            _container.Resolve<WallField>().Add(int.MaxValue, wall);
+            yield return Point(new Vector2(0.9f, 0.4f), true);
+            yield return new WaitForSecondsRealtime(0.4f);
+            Assert.That(hole.Position.x, Is.GreaterThan(position.x + 2.5f));
         }
 
         private IEnumerator Start()
@@ -154,6 +162,16 @@ namespace _Project.Tests
             }
 
             yield return null;
+        }
+
+        /// <summary>The tests run while the person works in another window.</summary>
+        private void ListenWithoutFocus()
+        {
+            _background = InputSystem.settings.backgroundBehavior;
+            _editorInput = InputSystem.settings.editorInputBehaviorInPlayMode;
+            InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
+            InputSystem.settings.editorInputBehaviorInPlayMode =
+                InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
         }
 
         private string Describe()

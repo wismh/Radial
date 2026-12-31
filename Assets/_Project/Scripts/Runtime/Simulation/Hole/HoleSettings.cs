@@ -7,24 +7,18 @@ namespace _Project.Simulation
     [Serializable]
     public struct HoleSettings
     {
-        [Tooltip("Fragments whose centre is inside this circle are torn off.")]
+        [Tooltip("Fragments whose centre is inside this circle are torn off and pulled.")]
         public float FieldRadius;
         [Tooltip("Visible disc with its rim. Fragments that cross it are swallowed for good.")]
         public float DiscRadius;
-        [Tooltip("Solid body against dark walls: the spiral without the rim, so the hole does not catch on corners.")]
-        public float BodyRadius;
         [Tooltip("Seconds of exponential smoothing behind the finger.")]
         public float FollowTime;
-        [Tooltip("How far the finger may run ahead of a hole that is stuck behind a wall.")]
-        public float Leash;
 
         public static HoleSettings Default => new()
         {
-            FieldRadius = 4f,
+            FieldRadius = 3.6f,
             DiscRadius = 1.2f,
-            BodyRadius = 1f,
             FollowTime = 0.04f,
-            Leash = 2.5f,
         };
     }
 }

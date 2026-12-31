@@ -38,22 +38,6 @@ MonoBehaviour:
     HitStopSeconds: 0
     Fx: 0
   - Event: 3
-    Trauma: 0.25
-    Zoom: 0
-    Haptic: 2
-    Sound: {fileID: 11400000, guid: 1e74fab1f85932542b863a2752ad30fb, type: 2}
-    IsMelodic: 0
-    HitStopSeconds: 0
-    Fx: 3
-  - Event: 4
-    Trauma: 0
-    Zoom: 0
-    Haptic: 3
-    Sound: {fileID: 11400000, guid: 07d4893afd248084a9197abee16ad7a1, type: 2}
-    IsMelodic: 0
-    HitStopSeconds: 0
-    Fx: 0
-  - Event: 5
     Trauma: 0
     Zoom: 0
     Haptic: 2
@@ -61,30 +45,22 @@ MonoBehaviour:
     IsMelodic: 0
     HitStopSeconds: 0
     Fx: 0
-  - Event: 6
+  - Event: 4
     Trauma: 0.9
     Zoom: 0.04
     Haptic: 6
     Sound: {fileID: 11400000, guid: 8b6023def4b04ac4f885803ebda83c86, type: 2}
     IsMelodic: 0
     HitStopSeconds: 0.08
-    Fx: 4
-  - Event: 7
-    Trauma: 0.6
-    Zoom: 0
-    Haptic: 6
-    Sound: {fileID: 11400000, guid: 60cfe351937b76d4a8ad43733d92309b, type: 2}
-    IsMelodic: 0
-    HitStopSeconds: 0
-    Fx: 5
-  - Event: 8
+    Fx: 3
+  - Event: 5
     Trauma: 0.3
     Zoom: -0.06
     Haptic: 4
     Sound: {fileID: 11400000, guid: 36ee2396933fe4341afc0e7740ea6d80, type: 2}
     IsMelodic: 0
     HitStopSeconds: 0
-    Fx: 6
+    Fx: 4
   maxShakeOffset: 0.18
   maxShakeDegrees: 1.2
   intakeShake: 0.02

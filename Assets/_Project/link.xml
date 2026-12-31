@@ -1,0 +1,6 @@
+<linker>
+  <!-- Levels and saves are filled by the JSON reader through reflection, scene objects by Zenject. -->
+  <assembly fullname="Radial.Domain" preserve="all"/>
+  <assembly fullname="Radial.Gameplay" preserve="all"/>
+  <assembly fullname="MyToolkit.Runtime" preserve="all"/>
+</linker>

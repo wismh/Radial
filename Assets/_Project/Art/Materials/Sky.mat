@@ -24,11 +24,9 @@ Material:
     serializedVersion: 3
     m_TexEnvs: []
     m_Ints: []
-    m_Floats:
-    - _Haze: 0.09
+    m_Floats: []
     m_Colors:
     - _Bottom: {r: 0.702, g: 0.784, b: 0.46299994, a: 1}
-    - _Hole: {r: 0, g: 0, b: 0, a: 0}
     - _Middle: {r: 0.533, g: 0.694, b: 0.47799987, a: 1}
     - _Top: {r: 0.31399998, g: 0.56899995, b: 0.49399996, a: 1}
     - _View: {r: 0, g: 7.5, b: 0, a: 0}

@@ -148,17 +148,8 @@ namespace _Project.Run
 
         private void Lose()
         {
-            if (_session.LossReason == LossReason.BalloonHit)
-            {
-                _balloon.Pop();
-                _feel.React(FeelEvent.LostByHit, _balloon.Position);
-            }
-            else
-            {
-                _hole.Collapse();
-                _feel.React(FeelEvent.LostByHole, _hole.Position);
-            }
-
+            _balloon.Pop();
+            _feel.React(FeelEvent.Lost, _balloon.Position);
             OpenLater<LoseScreen>(LossScreenDelay).Forget();
         }
 

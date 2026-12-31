@@ -6,6 +6,7 @@ namespace _Project.Simulation
     /// <summary>
     /// Rules of fragment movement. A fragment is never tied to the hole or to the finger: the hole only accelerates it
     /// towards its current centre, and the collected velocity makes the fragment overshoot and turn in an arc.
+    /// The pull ends at the ring. A slow hole eats everything, a hole that rushes by only nudges the matter.
     /// </summary>
     public static class FragmentMotion
     {
@@ -16,10 +17,6 @@ namespace _Project.Simulation
 
         // A swallowed fragment shrinks for a while even if it hits the core at once, otherwise it just blinks out.
         private const float ShortestSwallow = 0.6f;
-
-        // Torn fragments still feel the hole a little outside the ring. Without it a sharp turn would throw off
-        // half of the stream.
-        private const float GripReach = 1.35f;
 
         public static void Step(
             ref Fragment fragment,
@@ -64,19 +61,17 @@ namespace _Project.Simulation
             float2 toHole = hole.Center - position;
             float distance = math.length(toHole);
 
-            float grip = math.saturate((GripReach - distance / hole.FieldRadius) / (GripReach - 1f));
-
-            if (distance < 1e-4f || grip <= 0f)
+            if (distance < 1e-4f || distance >= hole.FieldRadius)
             {
                 return float2.zero;
             }
 
             float2 direction = toHole / distance;
-            float near = math.saturate(1f - distance / hole.FieldRadius);
+            float near = 1f - distance / hole.FieldRadius;
             float pull = math.lerp(settings.PullEdge, settings.PullCore, near * near);
             pull *= 1f + (variation * 2f - 1f) * settings.PullSpread;
             float2 sideways = new float2(-direction.y, direction.x) * (settings.Swirl * near);
-            return (direction * pull + sideways) * (hole.Strength * grip);
+            return direction * pull + sideways;
         }
 
         private static void Carry(ref Fragment fragment, in BodyPose body)
@@ -90,7 +85,7 @@ namespace _Project.Simulation
         {
             bool inside = math.distancesq(fragment.Position, hole.Center) < hole.FieldRadius * hole.FieldRadius;
 
-            if (!inside || fragment.Position.y > hole.Ceiling || hole.Strength <= 0f)
+            if (!inside || fragment.Position.y > hole.Ceiling)
             {
                 return;
             }
@@ -98,7 +93,6 @@ namespace _Project.Simulation
             fragment.State = FragmentState.Pulled;
             fragment.JustCaptured = true;
             fragment.Age = 0f;
-            fragment.CapturedAt = fragment.Position;
             fragment.Velocity = body.VelocityAt(fragment.Position);
             fragment.Spin = body.AngularVelocity
                 + math.radians(settings.MaxSpin) * (math.frac(fragment.Variation * 7.31f) * 2f - 1f);
@@ -107,7 +101,9 @@ namespace _Project.Simulation
         private static void Pull(ref Fragment fragment, in HoleField hole, in FragmentSettings settings, float dt)
         {
             float2 acceleration = Acceleration(fragment.Position, fragment.Variation, hole, settings);
-            float2 velocity = (fragment.Velocity + acceleration * dt) * math.exp(-settings.Drag * dt);
+            bool inField = math.distancesq(fragment.Position, hole.Center) < hole.FieldRadius * hole.FieldRadius;
+            float drag = inField ? settings.FieldDrag : settings.FreeDrag;
+            float2 velocity = (fragment.Velocity + acceleration * dt) * math.exp(-drag * dt);
             float speed = math.length(velocity);
 
             if (speed > settings.MaxSpeed)
@@ -145,7 +141,7 @@ namespace _Project.Simulation
         {
             bool crossedRim = math.distancesq(fragment.Position, hole.Center) < hole.DiscRadius * hole.DiscRadius;
 
-            if (crossedRim && hole.Strength > 0f)
+            if (crossedRim)
             {
                 fragment.State = FragmentState.Committed;
                 fragment.Age = 0f;

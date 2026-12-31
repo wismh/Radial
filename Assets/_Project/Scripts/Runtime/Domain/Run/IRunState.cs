@@ -9,8 +9,6 @@ namespace _Project.Run
 
         RunPhase Phase { get; }
 
-        LossReason LossReason { get; }
-
         int LevelIndex { get; }
 
         /// <summary>0..1</summary>
