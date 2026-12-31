@@ -1,5 +1,6 @@
-// Body of the hole: a rim with a spiral that runs down the funnel. Drawn over dark walls and below the matter. It clears
-// the depth under itself, so fragments are cut neither by it nor by a wall the hole is passing over. The model has radius 1.2; the innermost rings come first in the mesh.
+// Body of the hole: a rim with a spiral that runs down the funnel. Drawn before the dark walls and the matter, so both
+// cover it. It clears the depth under itself, so fragments that sink into it are not cut by the funnel. The model has
+// radius 1.2; the innermost rings come first in the mesh.
 Shader "Radial/Funnel"
 {
     Properties

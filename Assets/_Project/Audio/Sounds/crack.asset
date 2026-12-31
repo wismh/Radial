@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: crack
   m_EditorClassIdentifier: MyToolkit.Runtime::MyToolkit.Audio.SoundData
   _clip: {fileID: 8300000, guid: a58b4b428adad1847b9049e548da9371, type: 3}
-  _volume: 0.5
+  _volume: 0.35
   _pitchRange: {x: 0.9, y: 1.1}

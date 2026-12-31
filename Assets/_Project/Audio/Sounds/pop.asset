@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: pop
   m_EditorClassIdentifier: MyToolkit.Runtime::MyToolkit.Audio.SoundData
   _clip: {fileID: 8300000, guid: ca5ba1cde8c4db04b82a1eacbcec7f0f, type: 3}
-  _volume: 0.9
+  _volume: 0.6
   _pitchRange: {x: 1, y: 1}

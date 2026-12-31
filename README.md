@@ -15,7 +15,7 @@ portrait Game view. The mouse works as the finger.
 - Pace matters. A slow hole eats everything, a quick one almost everything, and a hole that rushes by only nudges the
   matter and leaves it behind.
 - White fragments are deadly for the balloon until they cross the rim of the hole. After that they are safe.
-- Dark walls stop the fragments. The hole and the balloon pass over them.
+- Dark walls stop the fragments. The hole slides under them, the balloon passes over them.
 - +1 for a fragment, +5 for a whole obstacle, +50 for a block without a single lost fragment.
 
 ## How it is built
