@@ -16,8 +16,8 @@ namespace _Project.Simulation
 
         public static HoleSettings Default => new()
         {
-            FieldRadius = 3.6f,
-            DiscRadius = 1.2f,
+            FieldRadius = 3f,
+            DiscRadius = 1f,
             FollowTime = 0.04f,
         };
     }

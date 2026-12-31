@@ -17,8 +17,8 @@ MonoBehaviour:
   dragMultiplier: 1.15
   threatDistance: 1.5
   hole:
-    FieldRadius: 3.6
-    DiscRadius: 1.2
+    FieldRadius: 3
+    DiscRadius: 1
     FollowTime: 0.04
   fragments:
     PullEdge: 70
